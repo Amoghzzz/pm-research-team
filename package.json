@@ -1,0 +1,25 @@
+{
+  "name": "pm-research-team",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "A team of AI agents that researches a product idea, writes a product spec and breaks it into tickets.",
+  "scripts": {
+    "research": "tsx src/cli.ts",
+    "check": "tsx src/check.ts",
+    "typecheck": "tsc --noEmit",
+    "approve": "tsx src/approve.ts",
+    "spec": "tsx src/spec.ts",
+    "ui": "tsx src/server.ts",
+    "bench": "tsx src/bench.ts"
+  },
+  "dependencies": {
+    "@google/genai": "^3.6.1",
+    "dotenv": "^18.0.10"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}

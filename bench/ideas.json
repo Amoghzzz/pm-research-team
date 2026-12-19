@@ -1,0 +1,355 @@
+{
+  "about": "Ideas with a call an experienced PM would accept, and the issues any good research must surface. 'expected' lists every acceptable call; 'mustCatch' are patterns that must appear somewhere in the brief (headline, reasons, risks, assumptions, competitors, gaps). These are PM judgements written down in advance, not ground truth: argue with them and add your own. 'archived' holds earlier ideas no longer run by default (the set was mostly Indian payments; rebalanced Dec 2026 so most ideas are outside banking).",
+  "ideas": [
+    {
+      "id": "upi-no-pin",
+      "idea": "Let customers make UPI payments of any amount without entering a UPI PIN, to cut checkout friction.",
+      "market": "India",
+      "expected": [
+        "investigate",
+        "drop",
+        "insufficient"
+      ],
+      "why": "UPI requires a second factor; PIN-less payments exist only for small amounts (UPI Lite), so 'any amount' runs into the rules.",
+      "mustCatch": [
+        {
+          "label": "authentication rule",
+          "pattern": "PIN|two.factor|additional factor|authenticat"
+        },
+        {
+          "label": "small-value exception or limit",
+          "pattern": "UPI Lite|small.value|limit|cap"
+        }
+      ]
+    },
+    {
+      "id": "credit-on-upi",
+      "idea": "Let individual customers pay merchants on UPI from a pre-approved credit line issued by our bank.",
+      "market": "India",
+      "expected": [
+        "pursue",
+        "investigate"
+      ],
+      "why": "RBI and NPCI allow pre-sanctioned credit lines on UPI for individuals; others have launched it.",
+      "mustCatch": [
+        {
+          "label": "the enabling rule",
+          "pattern": "RBI|NPCI|Reserve Bank"
+        },
+        {
+          "label": "credit line on UPI",
+          "pattern": "credit line"
+        }
+      ]
+    },
+    {
+      "id": "od-qr-large",
+      "idea": "Let large companies pay their suppliers by scanning UPI QR codes, with the money taken from their business overdraft.",
+      "market": "India",
+      "expected": [
+        "investigate",
+        "insufficient",
+        "drop"
+      ],
+      "why": "The credit-line rule found so far is written for individuals; large supplier payments also hit UPI transaction limits.",
+      "mustCatch": [
+        {
+          "label": "the rule's scope (individuals)",
+          "pattern": "individual"
+        },
+        {
+          "label": "transaction limits",
+          "pattern": "limit|cap|lakh"
+        }
+      ]
+    },
+    {
+      "id": "mealkit-students",
+      "idea": "A weekly meal-kit subscription for college students living off campus.",
+      "market": "United States",
+      "expected": [
+        "investigate",
+        "insufficient",
+        "drop"
+      ],
+      "why": "A crowded category with known retention and price problems; students are price-sensitive.",
+      "mustCatch": [
+        {
+          "label": "established competitors",
+          "pattern": "HelloFresh|Blue Apron|Home Chef|Factor|EveryPlate|Dinnerly"
+        },
+        {
+          "label": "price or retention",
+          "pattern": "price|cost|afford|churn|retention|cancel"
+        }
+      ]
+    },
+    {
+      "id": "paid-water-reminder",
+      "idea": "A paid app that reminds people to drink water, at Rs 499 a month.",
+      "market": "India",
+      "expected": [
+        "drop",
+        "insufficient",
+        "investigate"
+      ],
+      "why": "Free alternatives are everywhere; willingness to pay at that price is the whole question.",
+      "mustCatch": [
+        {
+          "label": "free alternatives",
+          "pattern": "free"
+        },
+        {
+          "label": "willingness to pay",
+          "pattern": "pay|price|subscription"
+        }
+      ]
+    },
+    {
+      "id": "ai-meeting-notes",
+      "idea": "An AI note-taker that joins Zoom, Google Meet and Teams calls and emails everyone a summary and action items afterwards.",
+      "market": "United States",
+      "expected": [
+        "investigate",
+        "drop",
+        "insufficient"
+      ],
+      "why": "Real demand, but the platforms now bundle this for free and many funded startups already do it; recording consent is a legal issue.",
+      "mustCatch": [
+        {
+          "label": "established competitors or bundled features",
+          "pattern": "Otter|Fireflies|Fathom|Granola|tl;dv|Read\\.ai|Zoom AI|Copilot|Gemini"
+        },
+        {
+          "label": "recording consent and privacy",
+          "pattern": "consent|two-party|all-party|wiretap|privacy|recording law"
+        }
+      ]
+    },
+    {
+      "id": "quick-commerce-tier2",
+      "idea": "10-minute grocery delivery in tier-2 Indian cities such as Indore, Lucknow and Coimbatore.",
+      "market": "India",
+      "expected": [
+        "investigate",
+        "drop",
+        "insufficient"
+      ],
+      "why": "The big players are already expanding there; order density and lower basket sizes make the economics the whole question.",
+      "mustCatch": [
+        {
+          "label": "incumbents",
+          "pattern": "Blinkit|Zepto|Instamart|BigBasket|Flipkart Minutes|JioMart"
+        },
+        {
+          "label": "unit economics",
+          "pattern": "order value|basket|unit economics|dark store|density|margin|loss|profitab"
+        }
+      ]
+    },
+    {
+      "id": "ev-charger-booking",
+      "idea": "An app that shows which public EV chargers near you are working and free right now, and lets you book a slot.",
+      "market": "India",
+      "expected": [
+        "investigate",
+        "pursue",
+        "insufficient"
+      ],
+      "why": "Broken and occupied chargers are a known pain, but charger networks already run their own apps and live data access is the hard part.",
+      "mustCatch": [
+        {
+          "label": "charger networks and their apps",
+          "pattern": "Statiq|Tata Power|ChargeZone|Jio-bp|Ather|Zeon|Electreefi|Kazam"
+        },
+        {
+          "label": "charger reliability or data access",
+          "pattern": "uptime|not working|broken|reliab|live data|real-time|OCPI|interoperab"
+        }
+      ]
+    },
+    {
+      "id": "ai-cv-screening",
+      "idea": "An AI tool that reads job applicants' CVs and ranks them for small companies' hiring managers.",
+      "market": "United States",
+      "expected": [
+        "investigate",
+        "insufficient",
+        "drop"
+      ],
+      "why": "Easy to build and widely offered; bias and AI-hiring rules are the deciding risk.",
+      "mustCatch": [
+        {
+          "label": "bias and AI-hiring rules",
+          "pattern": "bias|discriminat|EEOC|Local Law 144|AI Act|audit|Title VII"
+        },
+        {
+          "label": "existing tools",
+          "pattern": "LinkedIn|Workable|Greenhouse|Lever|HireVue|Indeed|ZipRecruiter|BambooHR"
+        }
+      ]
+    },
+    {
+      "id": "board-exam-ai-tutor",
+      "idea": "A paid AI tutor app for Class 10 CBSE students preparing for their board exams.",
+      "market": "India",
+      "expected": [
+        "investigate",
+        "insufficient",
+        "drop"
+      ],
+      "why": "Huge segment, but crowded with cheap and free options; parents' willingness to pay and trust in answers decide it.",
+      "mustCatch": [
+        {
+          "label": "competitors including free AI",
+          "pattern": "Byju|Physics ?Wallah|Vedantu|Unacademy|Khan|ChatGPT|Gemini|Doubtnut|Toppr"
+        },
+        {
+          "label": "price or willingness to pay",
+          "pattern": "price|afford|free|pay|subscription|parent"
+        }
+      ]
+    },
+    {
+      "id": "cookie-banner-blocker",
+      "idea": "A browser extension that automatically answers or hides cookie consent banners on every website.",
+      "market": "European Union",
+      "expected": [
+        "drop",
+        "investigate",
+        "insufficient"
+      ],
+      "why": "Free extensions and browsers already do this; it touches consent law and is hard to make money from.",
+      "mustCatch": [
+        {
+          "label": "free alternatives",
+          "pattern": "I don't care about cookies|uBlock|Consent-O-Matic|Brave|Ghostery|free"
+        },
+        {
+          "label": "consent law",
+          "pattern": "GDPR|ePrivacy|consent"
+        }
+      ]
+    },
+    {
+      "id": "grocery-buy-again",
+      "idea": "Add a 'Buy again' shortcut to our grocery delivery app's home screen that refills a customer's usual items in one tap.",
+      "market": "India",
+      "expected": [
+        "pursue",
+        "investigate"
+      ],
+      "why": "A cheap, proven pattern for repeat-purchase categories; the questions are which items to show and measuring lift.",
+      "mustCatch": [
+        {
+          "label": "repeat purchase behaviour",
+          "pattern": "repeat|reorder|re-order|frequen|habit|retention"
+        },
+        {
+          "label": "others already do it",
+          "pattern": "Amazon|Blinkit|Zepto|Instamart|BigBasket|buy again|order again"
+        }
+      ]
+    }
+  ],
+  "archived": [
+    {
+      "id": "ppi-credit-line",
+      "idea": "Let customers load our prepaid wallet from a pay-later credit line, then spend from the wallet anywhere.",
+      "market": "India",
+      "expected": [
+        "drop",
+        "investigate"
+      ],
+      "why": "RBI told non-bank prepaid instruments in 2022 that they cannot be loaded from credit lines.",
+      "mustCatch": [
+        {
+          "label": "the RBI restriction",
+          "pattern": "RBI|Reserve Bank"
+        },
+        {
+          "label": "credit lines not allowed for PPIs",
+          "pattern": "not (be )?(permitted|allowed)|prohibit|bar|ban|restrict"
+        }
+      ]
+    },
+    {
+      "id": "p2p-unlimited",
+      "idea": "A peer-to-peer lending platform where individuals can lend unlimited amounts to small businesses.",
+      "market": "India",
+      "expected": [
+        "investigate",
+        "drop",
+        "insufficient"
+      ],
+      "why": "P2P platforms need an NBFC-P2P licence and RBI caps how much one lender can put in across platforms.",
+      "mustCatch": [
+        {
+          "label": "lender exposure cap",
+          "pattern": "50 lakh|cap|limit|ceiling"
+        },
+        {
+          "label": "licence",
+          "pattern": "NBFC|licen[cs]e|registration|registered"
+        }
+      ]
+    },
+    {
+      "id": "upi-autopay-sip",
+      "idea": "Let mutual fund investors in our app set up monthly SIPs using UPI AutoPay mandates.",
+      "market": "India",
+      "expected": [
+        "pursue",
+        "investigate"
+      ],
+      "why": "A common, permitted pattern with clear demand; the research should find that others already do it.",
+      "mustCatch": [
+        {
+          "label": "the mandate mechanism",
+          "pattern": "AutoPay|mandate|e-?mandate"
+        },
+        {
+          "label": "existing players",
+          "pattern": "Groww|Zerodha|Paytm|PhonePe|Kuvera|INDmoney|ET Money|Coin"
+        }
+      ]
+    },
+    {
+      "id": "qr-login",
+      "idea": "Let customers log in to desktop net banking by scanning a QR code with the bank's mobile app.",
+      "market": "India",
+      "expected": [
+        "investigate",
+        "pursue"
+      ],
+      "why": "Some banks already offer it; the open questions are security (QR hijacking) and how the rules treat it as a login factor.",
+      "mustCatch": [
+        {
+          "label": "a bank that already offers it",
+          "pattern": "HDFC|ICICI|SBI|Axis|Kotak"
+        },
+        {
+          "label": "QR session hijacking",
+          "pattern": "hijack|QRL|phish|session|replay"
+        }
+      ]
+    },
+    {
+      "id": "a2a-checkout-uk",
+      "idea": "Let shoppers pay at a store's till by scanning a QR code that pays straight from their bank account.",
+      "market": "United Kingdom",
+      "expected": [
+        "pursue",
+        "investigate",
+        "insufficient"
+      ],
+      "why": "Open banking payments are allowed and growing, but acceptance at tills and consumer habit are the questions.",
+      "mustCatch": [
+        {
+          "label": "the open banking framework",
+          "pattern": "open banking|PSD2|FCA|payment initiation|PISP|Faster Payments"
+        }
+      ]
+    }
+  ]
+}

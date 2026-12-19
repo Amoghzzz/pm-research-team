@@ -1,0 +1,2643 @@
+{
+  "id": "2026-12-19T05-20-17-jc8",
+  "createdAt": "2026-12-19T05:20:17.513Z",
+  "status": "awaiting-approval",
+  "input": {
+    "idea": "Let customers make UPI payments of any amount without entering a UPI PIN, to cut checkout friction.",
+    "market": "India",
+    "researchers": [
+      "market",
+      "competitors"
+    ],
+    "depth": "quick",
+    "decision": "Should we build this?"
+  },
+  "reports": {
+    "market": {
+      "role": "market",
+      "answers": [
+        {
+          "questionId": "q1",
+          "findings": [
+            {
+              "claim": "RBI's enhanced UPI Lite framework supports up to ₹1,000 per transaction and a ₹5,000 total wallet limit at any point in time.",
+              "sources": [
+                {
+                  "url": "https://companyji.com/learn/upi-transaction-new-rules-2026",
+                  "title": "UPI Transaction New Rules 2026: Limits, Charges & MDR",
+                  "type": "other"
+                },
+                {
+                  "url": "https://es.tradingview.com/news/moneycontrol:13e76dbf3094b:0-upi-lite-rbi-raises-limit-of-wallet-to-rs-5-000-per-transaction-to-rs-1-000",
+                  "title": "UPI Lite: RBI raises limit of wallet to Rs 5,000, per transaction to Rs 1,000 — Noticias de TradingView",
+                  "type": "other"
+                },
+                {
+                  "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT93BF202BF7266D4E5FB257B8D6EDA5A686.PDF",
+                  "title": "भारतीय रज़वर् बैंक RESERVE BANK OF INDIA",
+                  "type": "other"
+                },
+                {
+                  "url": "https://paisesamjho.com/upi-lite-vs-upi-limits-explained",
+                  "title": "UPI Lite vs UPI: ₹1,000 / ₹5,000 Limits Explained",
+                  "type": "other"
+                }
+              ],
+              "confidence": "high",
+              "asOf": "2024",
+              "stance": "neutral"
+            },
+            {
+              "claim": "Covered domestic digital payments follow a two-factor authentication framework, with at least one factor dynamically created or proven unless exempted, while UPI Lite transactions are offline to the extent that Additional Factor of Authentication (AFA) is not required.",
+              "sources": [
+                {
+                  "url": "https://companyji.com/learn/upi-transaction-new-rules-2026",
+                  "title": "UPI Transaction New Rules 2026: Limits, Charges & MDR",
+                  "type": "other"
+                },
+                {
+                  "url": "https://es.tradingview.com/news/moneycontrol:13e76dbf3094b:0-upi-lite-rbi-raises-limit-of-wallet-to-rs-5-000-per-transaction-to-rs-1-000",
+                  "title": "UPI Lite: RBI raises limit of wallet to Rs 5,000, per transaction to Rs 1,000 — Noticias de TradingView",
+                  "type": "other"
+                }
+              ],
+              "confidence": "high",
+              "asOf": "2024",
+              "stance": "neutral"
+            },
+            {
+              "claim": "NPCI doubled the on-device biometric authentication ceiling from ₹5,000 to ₹10,000 for eligible UPI transactions.",
+              "sources": [
+                {
+                  "url": "https://companyji.com/learn/upi-transaction-new-rules-2026",
+                  "title": "UPI Transaction New Rules 2026: Limits, Charges & MDR",
+                  "type": "other"
+                }
+              ],
+              "confidence": "high",
+              "asOf": "2026",
+              "stance": "neutral"
+            },
+            {
+              "claim": "NPCI announced an increase in the transaction limit of certain payments using UPI from ₹1 lakh to ₹5 lakh for categories including Educational Services, IPOs, Hospitals, Tax Payments, and Government Securities.",
+              "sources": [
+                {
+                  "url": "https://www.thetechoutlook.com/current-affairs/business/npci-announces-increase-in-limit-of-upi-transaction-from-rs-1-lakh-to-rs-5-lakh",
+                  "title": "NPCI announces increase in limit of UPI transaction from Rs 1 lakh to Rs 5 lakh - The Tech Outlook",
+                  "type": "other"
+                }
+              ],
+              "confidence": "high",
+              "asOf": "2024",
+              "stance": "neutral"
+            },
+            {
+              "claim": "Users had to enter a 4- or 6-digit PIN for every minor transaction, slowing the payment down at busy merchant counters, which PIN-less solutions like UPI Lite aim to solve.",
+              "sources": [
+                {
+                  "url": "https://www.linkedin.com/pulse/upi-lite-set-expansion-npci-mandates-withdrawal-boost-rastogi--ddycc",
+                  "title": "\"UPI Lite Set for Expansion: NPCI Mandates Withdrawal Feature to Boost Adoption and Global Reach\"",
+                  "type": "forum"
+                },
+                {
+                  "url": "https://anirudhux.com/work/phonepe-upi-lite",
+                  "title": "UPI Lite · Anirudh Shrinivas",
+                  "type": "forum"
+                }
+              ],
+              "confidence": "low",
+              "asOf": "2024",
+              "stance": "for"
+            }
+          ]
+        },
+        {
+          "questionId": "q2",
+          "findings": [
+            {
+              "claim": "UPI Lite recorded 2.04 million transactions daily, valued at ₹20.02 crore in December 2024.",
+              "sources": [
+                {
+                  "url": "https://www.business-standard.com/finance/news/upi-s-share-in-total-digital-payments-in-india-grows-to-83-in-2024-125012701372_1.html",
+                  "title": "UPI's share in total digital payments in India grows to 83% in 2024 | Finance News - Business Standard",
+                  "type": "news"
+                },
+                {
+                  "url": "https://ddnews.gov.in/en/upis-share-in-indias-digital-payments-surged-to-83-rbi-report",
+                  "title": "UPI’s share in India’s digital payments surged to 83%: RBI report",
+                  "type": "official"
+                }
+              ],
+              "confidence": "high",
+              "asOf": "2024",
+              "stance": "neutral"
+            },
+            {
+              "claim": "More than 50 million users have adopted UPI Lite as of 2024.",
+              "sources": [
+                {
+                  "url": "https://www.linkedin.com/pulse/upi-lite-set-expansion-npci-mandates-withdrawal-boost-rastogi--ddycc",
+                  "title": "\"UPI Lite Set for Expansion: NPCI Mandates Withdrawal Feature to Boost Adoption and Global Reach\"",
+                  "type": "forum"
+                }
+              ],
+              "confidence": "low",
+              "asOf": "2024",
+              "stance": "for"
+            },
+            {
+              "claim": "UPI Lite boasts an impressive 99.9% success rate, even during peak transaction hours.",
+              "sources": [
+                {
+                  "url": "https://venuelabs.com?p=159558",
+                  "title": "UPI Statistics 2026: India's Digital Payments Revolution",
+                  "type": "other"
+                },
+                {
+                  "url": "https://www.demandsage.com/upi-statistics",
+                  "title": "UPI Market Share & Growth Statistics (2025)",
+                  "type": "other"
+                }
+              ],
+              "confidence": "medium",
+              "asOf": "2026",
+              "stance": "for"
+            },
+            {
+              "claim": "UPI Lite adoption has remained low or experienced slower initial traction due to limits and challenges, with some reports noting it has not gained significant traction or flopped initially.",
+              "sources": [
+                {
+                  "url": "https://juristsjunction.wordpress.com/2024/06/30/integrating-auto-replenishment-with-upi-lite-a-step-towards-seamless-digital-payments",
+                  "title": "Integrating Auto-Replenishment with UPI Lite: A Step Towards Seamless Digital Payments – Jurists' Junction",
+                  "type": "blog"
+                },
+                {
+                  "url": "https://gtm360.com/blog/2024/11/13/two-ways-to-boost-the-adoption-of-upi-lite",
+                  "title": "Two Ways To Boost The Adoption Of UPI Lite – GTM360 Blog",
+                  "type": "blog"
+                },
+                {
+                  "url": "https://bfsi.economictimes.indiatimes.com/news/fintech/upi-lite-adoption-remains-low-despite-advantages-potential/100602118",
+                  "title": "UPI Lite adoption remains low despite advantages, potential, ETBFSI",
+                  "type": "news"
+                }
+              ],
+              "confidence": "medium",
+              "asOf": "2024",
+              "stance": "against"
+            },
+            {
+              "claim": "There was a 13 per cent year-on-year increase in the average ticket size of a UPI Lite transaction, rising from ₹87 in December 2023 to ₹98 in December 2024.",
+              "sources": [
+                {
+                  "url": "https://www.business-standard.com/finance/news/upi-s-share-in-total-digital-payments-in-india-grows-to-83-in-2024-125012701372_1.html",
+                  "title": "UPI's share in total digital payments in India grows to 83% in 2024 | Finance News - Business Standard",
+                  "type": "news"
+                }
+              ],
+              "confidence": "high",
+              "asOf": "2024",
+              "stance": "neutral"
+            }
+          ]
+        }
+      ],
+      "gaps": [
+        "Exact failure rate figures specifically isolated for UPI Lite transactions versus regular UPI transactions are not fully detailed beyond general high success rates (99.9%) cited for UPI Lite."
+      ],
+      "conflicts": [
+        "Some sources report that UPI Lite adoption has been low and faced challenges leading to a lack of significant traction, while other sources highlight that it has crossed 50 million users and processes millions of transactions monthly."
+      ],
+      "searches": [
+        "RBI circular UPI Lite transaction limit authentication rules",
+        "NPCI guidelines PIN less UPI payment maximum cap 2024",
+        "UPI Lite adoption rate transaction volume data NPCI 2024",
+        "UPI Lite failure rate transaction statistics India",
+        "why people do not use UPI Lite India",
+        "UPI Lite low adoption reasons merchant complaints"
+      ],
+      "dropped": 0
+    },
+    "competitors": {
+      "role": "competitors",
+      "answers": [
+        {
+          "questionId": "c0",
+          "findings": [
+            {
+              "claim": "PhonePe offers UPI Lite, allowing PIN-less transactions for low-value amounts.",
+              "sources": [
+                {
+                  "url": "https://www.business-standard.com/companies/news/phonepe-goes-live-with-upi-lite-to-enable-low-value-transactions-123050300636_1.html",
+                  "title": "PhonePe goes live with UPI LITE to enable low-value transactions | Company News - Business Standard",
+                  "type": "news"
+                },
+                {
+                  "url": "https://www.phonepe.com/press/phonepe-goes-live-with-upi-lite",
+                  "title": "PhonePe goes live with UPI LITE",
+                  "type": "company"
+                }
+              ],
+              "confidence": "high",
+              "asOf": "2023",
+              "stance": "neutral"
+            },
+            {
+              "claim": "Google Pay offers UPI Lite for PIN-less small-value payments.",
+              "sources": [
+                {
+                  "url": "https://government.economictimes.indiatimes.com/news/digital-india/now-make-upi-payments-on-google-pay-without-entering-pin-how-to-activate-upi-lite/101730244",
+                  "title": "UPI Lite Google Pay: Now make UPI payments on Google Pay without entering pin; how to activate UPI LITE, ETGovernment",
+                  "type": "news"
+                },
+                {
+                  "url": "https://www.business-standard.com/companies/news/google-pay-rolls-out-upi-lite-feature-for-faster-low-value-transactions-123071300696_1.html",
+                  "title": "Google Pay rolls out UPI LITE feature for faster, low-value transactions | Company News - Business Standard",
+                  "type": "news"
+                },
+                {
+                  "url": "https://madhyamamonline.com/amp/business/google-pay-rolling-out-pin-free-payments-through-upi-lite-1181138",
+                  "title": "Google Pay rolling out PIN-free payments through UPI LITE",
+                  "type": "other"
+                }
+              ],
+              "confidence": "high",
+              "asOf": "2023",
+              "stance": "neutral"
+            },
+            {
+              "claim": "Paytm offers UPI Lite with auto top-up for PIN-less small payments.",
+              "sources": [
+                {
+                  "url": "https://paytm.com/blog/payments/upi/upi-lite-auto-top-up-feature",
+                  "title": "Auto Top-Up for UPI Lite Launching on October 31 | NPCI Update",
+                  "type": "blog"
+                },
+                {
+                  "url": "https://economictimes.indiatimes.com/topic/upi-lite-features",
+                  "title": "upi lite features: Latest News & Videos, Photos about upi lite features | The Economic Times - Page 1",
+                  "type": "news"
+                },
+                {
+                  "url": "https://paytm.com/blog/payments/upi/paytm-upi-lite-auto-top-up",
+                  "title": "Paytm Launches UPI Lite Auto Top-Up for Payments Under ₹500",
+                  "type": "blog"
+                }
+              ],
+              "confidence": "high",
+              "asOf": "2024",
+              "stance": "neutral"
+            },
+            {
+              "claim": "BHIM app offers UPI Lite for small-value transactions without a UPI PIN.",
+              "sources": [
+                {
+                  "url": "https://zeenews.india.com/technology/upi-lite-feature-heres-step-by-step-guide-to-enable-the-service-on-your-bhim-app-2523465.html/amp",
+                  "title": "UPI Lite Feature: Here's Step-by-Step guide to enable the service on your BHIM app  | Technology News | Zee News",
+                  "type": "other"
+                },
+                {
+                  "url": "https://www.bhimupi.org.in/bhim3",
+                  "title": "BHIM 3.0",
+                  "type": "other"
+                },
+                {
+                  "url": "https://economictimes.indiatimes.com/news/economy/how-upi-lite-can-make-it-faster-and-easier-to-make-small-payments/articleshow/98035931.cms",
+                  "title": "https://economictimes.indiatimes.com/news/economy/how-upi-lite-can-make-it-faster-and-easier-to-make-small-payments/articleshow/98035931.cms",
+                  "type": "news"
+                }
+              ],
+              "confidence": "high",
+              "asOf": "2022",
+              "stance": "neutral"
+            },
+            {
+              "claim": "Amazon Pay offers biometric authentication using fingerprint or facial recognition for UPI payments without entering a PIN.",
+              "sources": [
+                {
+                  "url": "https://www.91mobiles.com/hub/amazon-pay-upi-payments-fingerprint-face-biometrics-feature",
+                  "title": "You can now make UPI payments with fingerprint or facial recognition on Amazon Pay",
+                  "type": "other"
+                }
+              ],
+              "confidence": "medium",
+              "asOf": "2026",
+              "stance": "neutral"
+            }
+          ]
+        },
+        {
+          "questionId": "q3",
+          "findings": [
+            {
+              "claim": "PhonePe, Google Pay, Paytm, and BHIM offer UPI Lite for PIN-less or one-click payment features.",
+              "sources": [
+                {
+                  "url": "https://paytm.com/blog/payments/upi/upi-lite-auto-top-up-feature",
+                  "title": "Auto Top-Up for UPI Lite Launching on October 31 | NPCI Update",
+                  "type": "blog"
+                },
+                {
+                  "url": "https://government.economictimes.indiatimes.com/news/digital-india/now-make-upi-payments-on-google-pay-without-entering-pin-how-to-activate-upi-lite/101730244",
+                  "title": "UPI Lite Google Pay: Now make UPI payments on Google Pay without entering pin; how to activate UPI LITE, ETGovernment",
+                  "type": "news"
+                },
+                {
+                  "url": "https://www.business-standard.com/companies/news/phonepe-goes-live-with-upi-lite-to-enable-low-value-transactions-123050300636_1.html",
+                  "title": "PhonePe goes live with UPI LITE to enable low-value transactions | Company News - Business Standard",
+                  "type": "news"
+                },
+                {
+                  "url": "https://zeenews.india.com/technology/upi-lite-feature-heres-step-by-step-guide-to-enable-the-service-on-your-bhim-app-2523465.html/amp",
+                  "title": "UPI Lite Feature: Here's Step-by-Step guide to enable the service on your BHIM app  | Technology News | Zee News",
+                  "type": "other"
+                }
+              ],
+              "confidence": "high",
+              "asOf": "2024",
+              "stance": "neutral"
+            },
+            {
+              "claim": "UPI Lite allows single transactions up to ₹1,000 without entering a PIN, with a maximum wallet balance limit of ₹5,000 and a daily spending limit of ₹4,000.",
+              "sources": [
+                {
+                  "url": "https://www.timesnownews.com/business-economy/personal-finance/npci-raises-upi-lite-limits-from-rs-500-to-rs-1000-and-introduces-auto-top-up-from-this-date-article-114940270",
+                  "title": "NPCI Raises UPI Lite Limits From Rs 500 to Rs 1000 And Introduces Auto Top-Up From This Date | Times Now",
+                  "type": "other"
+                },
+                {
+                  "url": "https://paytm.com/blog/payments/upi/is-it-safe-to-use-upi-payment-apps-for-money-transactions",
+                  "title": "Is It Safe to Use UPI Payment Apps for Money Transactions",
+                  "type": "blog"
+                },
+                {
+                  "url": "https://www.zwitch.io/blog/what-is-upi-lite-features-how-it-works",
+                  "title": "What is UPI Lite? Features, Limits, and How It Works",
+                  "type": "blog"
+                }
+              ],
+              "confidence": "high",
+              "asOf": "2024",
+              "stance": "neutral"
+            },
+            {
+              "claim": "Biometric UPI authentication allows PIN-less payments up to ₹5,000 using fingerprint scans or facial recognition.",
+              "sources": [
+                {
+                  "url": "https://www.businesstoday.in/amp/personal-finance/banking/story/no-more-upi-pin-pay-up-to-rs5000-using-fingerprint-or-face-id-with-biometric-upi-payments-528216-2026-04-30",
+                  "title": "No more UPI PIN? Pay up to ₹5,000 using fingerprint or Face ID with biometric UPI payments - BusinessToday",
+                  "type": "news"
+                },
+                {
+                  "url": "https://ecorpit.com/upi-biometric-authentication-security-rbi-rules",
+                  "title": "UPI biometric payments: how they work, RBI rules and risks",
+                  "type": "other"
+                }
+              ],
+              "confidence": "high",
+              "asOf": "2026",
+              "stance": "neutral"
+            }
+          ]
+        },
+        {
+          "questionId": "q4",
+          "findings": [
+            {
+              "claim": "Payment gateways and platforms manage checkouts by enforcing NPCI guidelines that push toward UPI Intent and QR flows while restricting manual VPA entry on mobile devices.",
+              "sources": [
+                {
+                  "url": "https://www.cashfree.com/docs/payments/manage/payment-methods/upi-collect?search=upi+",
+                  "title": "UPI Collect Deprecation | Cashfree",
+                  "type": "other"
+                },
+                {
+                  "url": "https://razorpay.com/blog/upi-intent-vs-collect-success-rates",
+                  "title": "UPI Intent vs Collect: Which One Actually Works Better in 2026?",
+                  "type": "blog"
+                }
+              ],
+              "confidence": "high",
+              "asOf": "2026",
+              "stance": "neutral"
+            },
+            {
+              "claim": "Signed Intent helps prevent deep-link tampering in the UPI Intent flow.",
+              "sources": [
+                {
+                  "url": "https://razorpay.com/blog/upi-intent-vs-collect-success-rates",
+                  "title": "UPI Intent vs Collect: Which One Actually Works Better in 2026?",
+                  "type": "blog"
+                }
+              ],
+              "confidence": "low",
+              "asOf": "2026",
+              "stance": "neutral"
+            }
+          ]
+        }
+      ],
+      "gaps": [
+        "Exact proprietary liability management protocols used individually by payment gateways like Razorpay and Cashfree during high-value checkouts were not fully detailed beyond compliance with NPCI and RBI authentication norms."
+      ],
+      "conflicts": [
+        "Sources mention varying historical figures for UPI Lite limits due to incremental updates over time (e.g., per-transaction limits previously cited as ₹200 or ₹500, and later raised to ₹1,000; wallet balances previously cited as ₹2,000 and later raised to ₹5,000)."
+      ],
+      "searches": [
+        "UPI circle delegate payments feature India",
+        "UPI lite wallet auto top up limit NPCI",
+        "UPI apps pin less payment features transaction limits",
+        "Google Pay PhonePe Paytm one click UPI payment India",
+        "payment gateway friction reduction UPI checkout India liability",
+        "Razorpay Cashfree UPI intent flow authentication rules NPCI",
+        "UPI lite adoption failure reasons India",
+        "RBI ban on pin less UPI payments security risks",
+        "Google Pay UPI lite automatic pinless payments",
+        "PhonePe UPI lite automatic pinless payments",
+        "Paytm UPI lite automatic pinless payments",
+        "BHIM UPI lite automatic pinless payments",
+        "Zepto UPI lite automatic pinless payments",
+        "Blinkit UPI lite automatic pinless payments",
+        "Amazon Pay UPI lite automatic pinless payments",
+        "Cred UPI lite automatic pinless payments",
+        "UPI wallet for small transactions India",
+        "zero pin UPI payments India"
+      ],
+      "dropped": 0,
+      "landscape": {
+        "feature": "UPI lite automatic pinless payments",
+        "checked": [
+          "Google Pay",
+          "PhonePe",
+          "Paytm",
+          "BHIM",
+          "Zepto",
+          "Blinkit",
+          "Amazon Pay",
+          "Cred"
+        ]
+      }
+    }
+  },
+  "trace": [
+    {
+      "agent": "screen",
+      "model": "gemini-3.5-flash-lite",
+      "startedAt": "2026-12-19T05:20:17.531Z",
+      "ms": 705,
+      "inputTokens": 310,
+      "outputTokens": 34,
+      "searchQueries": 0,
+      "ok": true
+    },
+    {
+      "agent": "clarifier",
+      "model": "gemini-3.5-flash-lite",
+      "startedAt": "2026-12-19T05:20:18.250Z",
+      "ms": 3630,
+      "inputTokens": 224,
+      "outputTokens": 788,
+      "searchQueries": 0,
+      "ok": true
+    },
+    {
+      "agent": "planner",
+      "model": "gemini-3.5-flash",
+      "startedAt": "2026-12-19T05:20:25.659Z",
+      "ms": 70063,
+      "inputTokens": 779,
+      "outputTokens": 2578,
+      "searchQueries": 0,
+      "ok": true
+    },
+    {
+      "agent": "researcher:market:queries",
+      "model": "gemini-3.5-flash-lite",
+      "startedAt": "2026-12-19T05:21:35.741Z",
+      "ms": 798,
+      "inputTokens": 351,
+      "outputTokens": 153,
+      "searchQueries": 0,
+      "ok": true
+    },
+    {
+      "agent": "researcher:market:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:36.540Z",
+      "ms": 1079,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:competitors:queries",
+      "model": "gemini-3.5-flash-lite",
+      "startedAt": "2026-12-19T05:21:35.742Z",
+      "ms": 2785,
+      "inputTokens": 373,
+      "outputTokens": 220,
+      "searchQueries": 0,
+      "ok": true
+    },
+    {
+      "agent": "researcher:market:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:37.620Z",
+      "ms": 1224,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:competitors:landscape",
+      "model": "gemini-3.5-flash-lite",
+      "startedAt": "2026-12-19T05:21:38.528Z",
+      "ms": 809,
+      "inputTokens": 190,
+      "outputTokens": 101,
+      "searchQueries": 0,
+      "ok": true
+    },
+    {
+      "agent": "researcher:market:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:38.844Z",
+      "ms": 850,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:competitors:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:39.337Z",
+      "ms": 1489,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:market:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:39.695Z",
+      "ms": 1372,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:market:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:41.068Z",
+      "ms": 1274,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:competitors:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:40.827Z",
+      "ms": 1785,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:market:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:42.343Z",
+      "ms": 827,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:competitors:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:42.612Z",
+      "ms": 956,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:competitors:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:43.569Z",
+      "ms": 1393,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:market:findings",
+      "model": "gemini-3.5-flash-lite",
+      "startedAt": "2026-12-19T05:21:43.171Z",
+      "ms": 2707,
+      "inputTokens": 7489,
+      "outputTokens": 1033,
+      "searchQueries": 0,
+      "ok": true
+    },
+    {
+      "agent": "researcher:competitors:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:44.962Z",
+      "ms": 1296,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:competitors:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:46.259Z",
+      "ms": 1395,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:competitors:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:47.654Z",
+      "ms": 1244,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:competitors:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:48.898Z",
+      "ms": 881,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:competitors:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:49.780Z",
+      "ms": 881,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:competitors:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:50.661Z",
+      "ms": 1059,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:competitors:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:51.720Z",
+      "ms": 863,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:competitors:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:52.583Z",
+      "ms": 877,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:competitors:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:53.460Z",
+      "ms": 768,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:competitors:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:54.228Z",
+      "ms": 1187,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:competitors:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:55.429Z",
+      "ms": 863,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:competitors:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:56.293Z",
+      "ms": 867,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:competitors:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:57.161Z",
+      "ms": 875,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:competitors:search",
+      "model": "tavily-search",
+      "startedAt": "2026-12-19T05:21:58.036Z",
+      "ms": 1520,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 1,
+      "ok": true
+    },
+    {
+      "agent": "researcher:competitors:findings",
+      "model": "gemini-3.5-flash-lite",
+      "startedAt": "2026-12-19T05:21:59.560Z",
+      "ms": 3815,
+      "inputTokens": 16343,
+      "outputTokens": 1125,
+      "searchQueries": 0,
+      "ok": true
+    },
+    {
+      "agent": "researcher:competitors:findings:retry",
+      "model": "gemini-3.5-flash-lite",
+      "startedAt": "2026-12-19T05:22:03.378Z",
+      "ms": 3154,
+      "inputTokens": 16373,
+      "outputTokens": 991,
+      "searchQueries": 0,
+      "ok": true
+    },
+    {
+      "agent": "verifier:1",
+      "model": "groq:openai/gpt-oss-120b",
+      "startedAt": "2026-12-19T05:22:06.543Z",
+      "ms": 3665,
+      "inputTokens": 3798,
+      "outputTokens": 2271,
+      "searchQueries": 0,
+      "ok": true
+    },
+    {
+      "agent": "verifier:2",
+      "model": "groq:openai/gpt-oss-120b",
+      "startedAt": "2026-12-19T05:22:10.216Z",
+      "ms": 57,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 0,
+      "ok": false,
+      "error": "Groq 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m86yxsdme16bpht6kswrgtfw` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used"
+    },
+    {
+      "agent": "verifier:2",
+      "model": "gemini-3.5-flash-lite",
+      "startedAt": "2026-12-19T05:22:10.274Z",
+      "ms": 3694,
+      "inputTokens": 4014,
+      "outputTokens": 652,
+      "searchQueries": 0,
+      "ok": true
+    },
+    {
+      "agent": "verifier:3",
+      "model": "groq:openai/gpt-oss-120b",
+      "startedAt": "2026-12-19T05:22:13.975Z",
+      "ms": 74,
+      "inputTokens": 0,
+      "outputTokens": 0,
+      "searchQueries": 0,
+      "ok": false,
+      "error": "Groq 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m86yxsdme16bpht6kswrgtfw` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used"
+    },
+    {
+      "agent": "verifier:3",
+      "model": "gemini-3.5-flash-lite",
+      "startedAt": "2026-12-19T05:22:14.049Z",
+      "ms": 3293,
+      "inputTokens": 5120,
+      "outputTokens": 771,
+      "searchQueries": 0,
+      "ok": true
+    },
+    {
+      "agent": "verifier:4",
+      "model": "groq:openai/gpt-oss-120b",
+      "startedAt": "2026-12-19T05:22:17.347Z",
+      "ms": 1112,
+      "inputTokens": 1665,
+      "outputTokens": 684,
+      "searchQueries": 0,
+      "ok": true
+    },
+    {
+      "agent": "synthesizer:r1",
+      "model": "gemini-3.5-flash",
+      "startedAt": "2026-12-19T05:22:18.485Z",
+      "ms": 72527,
+      "inputTokens": 4517,
+      "outputTokens": 6618,
+      "searchQueries": 0,
+      "ok": true
+    }
+  ],
+  "errors": [],
+  "screen": {
+    "verdict": "ok",
+    "reason": "This is a valid product feature idea focused on reducing checkout friction in digital payments."
+  },
+  "clarification": {
+    "questions": [
+      {
+        "id": "c1",
+        "question": "Does 'without a UPI PIN' rely on a pre-funded balance/mandate model (like UPI Lite), or are we assuming a regulatory change for direct bank debits?",
+        "why": "It changes whether we research user trust in stored balances versus risk tolerance for direct account debits.",
+        "options": [
+          "Pre-funded balance or mandate model",
+          "Direct bank debit (assuming policy changes)",
+          "Not sure yet"
+        ]
+      },
+      {
+        "id": "c2",
+        "question": "Does this capability apply universally to any merchant checkout, or strictly to saved/trusted merchants?",
+        "why": "It changes the fraud, security, and friction scenarios we need to test with users.",
+        "options": [
+          "Universally at any merchant",
+          "Only for saved or trusted merchants",
+          "Open to recommendation based on research"
+        ]
+      }
+    ],
+    "skipped": true
+  },
+  "brief": {
+    "title": "PIN-less UPI payments for any amount",
+    "summary": "Allow consumers in India to execute UPI payments of any transaction value without entering a UPI PIN to eliminate checkout friction.",
+    "targetUser": "UPI users in India making online and offline payments who want faster checkout.",
+    "assumptions": [
+      "RBI and NPCI regulations permit PIN-less UPI transactions for high and uncapped transaction amounts without multi-factor authentication.",
+      "Indian consumers prefer removing PIN entry friction over the potential security risks for high-value payments.",
+      "NPCI infrastructure and sponsor banks technically support processing zero-PIN UPI transactions above existing UPI Lite limits.",
+      "The financial fraud liability and chargeback costs associated with PIN-less high-value UPI transactions are sustainable for the business."
+    ],
+    "questions": [
+      {
+        "id": "c0",
+        "role": "competitors",
+        "question": "Who in India already offers this exact feature, or the closest version of it? For each: the company, the product or feature name, how it works, and since when.",
+        "why": "Tells us whether we would be first, a follower or late, and what users already expect."
+      },
+      {
+        "id": "q1",
+        "role": "market",
+        "question": "What are the current RBI and NPCI regulatory guidelines, maximum per-transaction caps, and authentication mandates for PIN-less UPI payments (e.g., UPI Lite, UPI Lite X, UPI AutoPay) in India for 2023-2024?",
+        "why": "Feeds the decision of whether to build this by determining if processing PIN-less UPI transactions of any amount is legally compliant."
+      },
+      {
+        "id": "q2",
+        "role": "market",
+        "question": "What are the adoption rates, transaction volume figures, and failure rate comparisons for PIN-less UPI payment solutions (like UPI Lite) in India in 2023-2024?",
+        "why": "Feeds the decision of whether to build this by measuring existing user demand and performance benefits of PIN-less payment flows."
+      },
+      {
+        "id": "q3",
+        "role": "competitors",
+        "question": "Which UPI apps (such as PhonePe, Google Pay, Paytm, and BHIM) offer PIN-less or one-click payment features, and what are their transaction limits, positioning, and feature restrictions?",
+        "why": "Feeds the decision of whether to build this by benchmarking competitive alternatives and identifying market gaps around PIN-less checkout."
+      },
+      {
+        "id": "q4",
+        "role": "competitors",
+        "question": "How do payment gateways in India (such as Razorpay, Cashfree, and Paytm) manage friction and fraud liability during high-value UPI checkouts without violating authentication norms?",
+        "why": "Feeds the decision of whether to build this by examining how competitors solve checkout friction for high-value transactions within system constraints."
+      }
+    ],
+    "assumptionKinds": [
+      "rules",
+      "value",
+      "feasibility",
+      "viability"
+    ]
+  },
+  "searchCache": {
+    "market": {
+      "searches": [
+        "RBI circular UPI Lite transaction limit authentication rules",
+        "NPCI guidelines PIN less UPI payment maximum cap 2024",
+        "UPI Lite adoption rate transaction volume data NPCI 2024",
+        "UPI Lite failure rate transaction statistics India",
+        "why people do not use UPI Lite India",
+        "UPI Lite low adoption reasons merchant complaints"
+      ],
+      "results": [
+        {
+          "title": "UPI Transaction New Rules 2026: Limits, Charges & MDR",
+          "url": "https://companyji.com/learn/upi-transaction-new-rules-2026",
+          "content": "# UPI Transaction New Rules 2026\n## What are the UPI transaction new rules in 2026?\n### ₹10,000 biometric approval limit\nNPCI doubled the on-device biometric authentication ceiling from ₹5,000 to ₹10,000 for eligible UPI transactions.\n\nUPI PIN continues; biometric use is not a new general UPI cap\n\n### RBI authentication directions\n\nCovered domestic digital payments follow a two-factor framework, with at least one factor dynamically created or proven unless exempted.\n\nOTP is not banned [...] \n\n### Up to ₹5 lakh for selected use cases\n\nHigher ceilings apply to approved categories and verified merchants. This does not turn every P2P transfer into a ₹5 lakh transaction.\n\nBank/app internal limits may be lower\n\n### UPI Lite: ₹1,000 per transaction\n\nRBI's enhanced UPI Lite framework supports up to ₹1,000 per transaction and a ₹5,000 wallet limit.\n\nDesigned for small-value payments [...] \n## UPI transaction limit 2026: normal, daily and category-wise limits\nUPI Lite\n\n₹1,000\n\nBiometric approval\n\n₹10,000\n\nNormal UPI\n\n₹1 lakh\n\nJewellery\n\n₹2 lakh\n\nSelected categories\n\n₹5 lakh\n\nWhy your app may show a lower limit\n\nNPCI's ceiling is not a promise that every bank will permit the maximum. The higher-limit circular expressly allows member banks to set internal limits based on their policies.\n\nSources: NPCI UPI FAQs · NPCI higher-limit circular OC-185B · RBI tax-payment UPI limit.",
+          "score": 0.7527403,
+          "retrievedAt": "2026-12-19T05:21:37.619Z",
+          "hash": "9b5d476e99b43742",
+          "type": "other"
+        },
+        {
+          "title": "UPI Cash Withdrawal Limit at Shops and Micro ATMs (2026)",
+          "url": "https://payonclick.in/blog/upi-cash-withdrawal-limits",
+          "content": "# Official UPI cash withdrawal limits: per transaction, per day, per month\n| Rule | What the circular says |\n|---|---|\n| Per transaction | Up to ₹5,000 |\n| Per day | Up to ₹10,000 |\n| Per month | Up to ₹50,000 |\n| Authentication | Two-factor authentication on every transaction |\n| QR code | Dynamic UPI QR only |\n| Accounts not allowed | UPI Lite, and accounts that are credit in nature |",
+          "score": 0.7325918,
+          "retrievedAt": "2026-12-19T05:21:37.619Z",
+          "hash": "1d7a1ff12eba0c03",
+          "type": "blog"
+        },
+        {
+          "title": "UPI Lite: RBI raises limit of wallet to Rs 5,000, per transaction to Rs 1,000 — Noticias de TradingView",
+          "url": "https://es.tradingview.com/news/moneycontrol:13e76dbf3094b:0-upi-lite-rbi-raises-limit-of-wallet-to-rs-5-000-per-transaction-to-rs-1-000",
+          "content": "# UPI Lite: RBI raises limit of wallet to Rs 5,000, per transaction to Rs 1,000\nUPI Lite transactions are offline to the extent that Additional Factor of Authentication (AFA) is not required, and transaction alerts are not sent in real time.\n\nCurrently, the upper limit of an offline payment transaction is Rs 500 and the total limit for offline transactions on a payment instrument is Rs 2,000 at any point in time.\n\nThe Reserve Bank on Wednesday amended the 'offline framework' issued in January 2022 with an aim at facilitating small value digital payments in offline mode. [...] \"…the enhanced limits for UPI Lite shall be Rs 1,000 per transaction, with Rs 5,000 being the total limit at any point in time,\" said a Reserve Bank circular.\n\nAn announcement in this regard was made by the central bank in October this year.An offline payment means a transaction which does not require internet or telecom connectivity to take effect.\n\nLea el artículo completo",
+          "score": 0.70629174,
+          "retrievedAt": "2026-12-19T05:21:37.619Z",
+          "hash": "a427e02b4337d015",
+          "type": "other"
+        },
+        {
+          "title": "भारतीय रज़वर् बैंक RESERVE BANK OF INDIA",
+          "url": "https://rbidocs.rbi.org.in/rdocs/notification/PDFs/NT93BF202BF7266D4E5FB257B8D6EDA5A686.PDF",
+          "content": "# भारतीय रज़वर् बैंक RESERVE BANK OF INDIA\n2. A reference is also invited to the <u>Statement on Developmental and Regulatory Policies</u> <u>dated October 09, 2024</u>, wherein it was announced that the stated limits shall be enhanced for UPI Lite. Accordingly, the <u>Offline framework</u> has been updated and the enhanced limits for UPI [...] \n\n# Subsumed within RBI circular dated January 03, 2022\nLite shall be ₹1,000 per transaction, with ₹5,000 being the total limit at any point in time.",
+          "score": 0.7019174,
+          "retrievedAt": "2026-12-19T05:21:37.619Z",
+          "hash": "a3644c5b4f32ad9b",
+          "type": "other"
+        },
+        {
+          "title": "UPI Lite vs UPI: ₹1,000 / ₹5,000 Limits Explained",
+          "url": "https://paisesamjho.com/upi-lite-vs-upi-limits-explained",
+          "content": "# UPI Lite vs UPI: Limits, PIN-less Payments & When to Use Which\nOn 4 December 2024, RBI issued circular CO.DPSS.POLC.No.S908/02-14-003/2024-25 that raised UPI Lite to ₹1,000 per transaction and a ₹5,000 on-device wallet ceiling (up from the older ₹500 / ₹2,000 design). Regular UPI stays the product for larger P2P and merchant payments. Ordinary use is commonly capped around ₹1 lakh per transaction, with higher ceilings for select categories. Secondary explainers from Mint and Moneycontrol map those category ceilings well. [...] \n## UPI Lite vs UPI: how they actually differ\nIf a payment is above the Lite per-transaction cap, the app should route you to regular UPI (or decline Lite). Do not try to force Lite for a ₹5,000 merchant bill. That is regular UPI territory.\n\n## What are the current UPI Lite limits?\n\nPer RBI’s 4 December 2024 circular enhancing UPI Lite, the per-transaction ceiling is up to ₹1,000 (enhanced from ₹500), and the total Lite wallet limit is up to ₹5,000 (enhanced from ₹2,000). [...] \n## Frequently asked questions\n### What is the UPI Lite limit 1000 rule?\nAfter RBI’s 4 Dec 2024 enhancement, UPI Lite per-transaction limit is up to ₹1,000, with total wallet limit up to ₹5,000.\n\n### Is the UPI Lite wallet 5000 interest-bearing?\n\nNo. Lite balance is designed as non-interest bearing. It is a payment float, not a savings product.\n\n### What is the UPI daily limit 1 lakh about?\n\nOrdinary regular UPI is commonly capped around ₹1 lakh per transaction; banks may set lower daily/pe",
+          "score": 0.68846846,
+          "retrievedAt": "2026-12-19T05:21:37.619Z",
+          "hash": "021cdf380cf5ecc7",
+          "type": "other"
+        },
+        {
+          "title": "UPI LITE X Guideline_Jan'24",
+          "url": "https://www.npci.org.in/uploads/UPI_LITE_X_Brand_Guidelines_b5007d7240.pdf",
+          "content": "# GUIDELINES\n## Improper Usage\n||UPI LITE X-New User User should have NFC compatible device|Customer has linked an issuing bank account. Customer has set UPI PIN for the respective Issuing bank account.||||||\n|---|---|---|---|---|---|---|---|\n| Scan IPO | Send Money Other Feature Voucher | Tap & Pay Donate | vulputate velit | Enable to UPI LITE X Lorem ipsum dolor sit amet, consectetuer adipiscing elit, sed diam nonummy nibh euismod tincidunt ut laoreet dolore magna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis [...] \nmagna aliquam erat volutpat. Ut wisi enim ad minim veniam, quis nostrud exerci tation ullamcorper suscipit lobortis nisl ut aliquip ex ea commodo consequat. Duis autem vel eum iriure dolor in hendrerit in vulputate velit I agree Terms & Conditions | [...] \n||UPI LITE X-New User|Customer has linked an issuing bank account. User should have NFC compatible device|Customer has set UPI PIN for the respective Issuing bank account.|||||||\n|---|---|---|---|---|---|---|---|---|---|\n| Amount `500 | `XXXX.00 Recommnded `1000 Bank Account Select Bank Account | `1500 `2000 POWERED BY |  | 1 |  | Enter UPI PIN 2 | 3 | Money added Successfully! `XXXX.00 added successfully to your UPI LITE |\n| Enable UPI LITE |  | 4 |  | 5 | 6 |",
+          "score": 0.6579781,
+          "retrievedAt": "2026-12-19T05:21:38.843Z",
+          "hash": "99d8076a49b228df",
+          "type": "official"
+        },
+        {
+          "title": "JSA Newsletter | FinTech (24th Edition) | July – September 2024 | Legal 500",
+          "url": "https://www.legal500.com/intelligence/india/technology/jsa-newsletter-fintech-24th-edition-july-%E2%80%93-september-2024",
+          "content": "# Quick Snapshots\n1. NPCI introduces auto top-up on UPI Lite: NPCI has introduced a new auto top-up feature on UPI Lite. UPI Lite is a wallet that enables users to make small-value transactions without the need for a UPI PIN. Currently, users can make PIN-less transactions of up to INR 500 (Indian Rupees five hundred) and maintain a maximum balance limit of INR 2,000 (Indian Rupees two thousand). However, when the balance is exhausted, users must manually reload it from their bank accounts. The new auto top-up ",
+          "score": 0.6475754,
+          "retrievedAt": "2026-12-19T05:21:38.843Z",
+          "hash": "8a23d99d097aac74",
+          "type": "other"
+        },
+        {
+          "title": "Credit on UPI, UPI Circle & UPI Lite: 2025–26 | PDF",
+          "url": "https://www.slideshare.net/slideshow/credit-on-upi-upi-circle-upi-lite-2025-26/288513362",
+          "content": "2023 (RBI circular) institute.payomatix.com | institute@payomatix.com | +91 9776769666 Gauri Rathor, Program & Business Head | 5 / 19  UPI Circle UPI required own bank account; excluded dependents Primary delegates UPI spend to secondary; no bank account needed for secondary Aug 2024 (NPCI circular) UPI Lite UPI needed internet + PIN for every transaction; friction for small payments On-device wallet up to ₹2,000; no PIN for txns ≤ ₹500; works near-offline Sep 2022 (NPCI launch) UPI Lite X UPI",
+          "score": 0.6261242,
+          "retrievedAt": "2026-12-19T05:21:38.843Z",
+          "hash": "44b63315b6721760",
+          "type": "other"
+        },
+        {
+          "title": "UPI AutoPay- Guideline_March'24",
+          "url": "https://www.npci.org.in/uploads/UPI_Auto_Pay_Brand_Guidelines_bcabed7282.pdf",
+          "content": "# AUTOPAY\n## AUTOPAY AUTOPAY\nPay now\n||Payment option The 'Pay by any UPI app' to be displayed prominently under the UPI section. Any deep/direct integration (e.g. preferred UPI app), if any, shall only be permitted to appear after the 'Pay by any UPI app' option||Select UPI as the payment mode|\n|---|---|---|---|\nAUTOPAY payment Preferred UPI App 'Y' UPI app | [...] \n|Payment option|Enter UPI ID details||Notification on next steps|\n|---|---|---|---|\n| 10:10 |  | 10:10 |\n| LOGO |  | LOGO |\n| Setup Recurring Payments You are creating UPI Mandate for your electricity bill |  | Complete your payment Click on the notification received on your UPI App Check the mandate information |\n|Enter UPI ID 9|Pay now|confirmation|Enter UPI PIN for| [...] \n|Mandate Acceptance UPI AUTOPAY unit usage in Mobile App.|||Reconfirming the details|||Entering UPI PIN||\n|---|---|---|---|---|---|---|---|\n| 10:10 Received from Merchant name: Amount: XXX Start Date: End Date: Frequency: | AUTOPAY UPI AUTOPAY Details | 10:10 To: Sending: | Bank Name A/c number You are | POWERED BY `1:00 ENTER 6 - DIGIT UPI PIN SENDING ` 1.00 account to SURESSH KUMERR | 50 pixels Details SURESSH KUMERR from your |",
+          "score": 0.6071392,
+          "retrievedAt": "2026-12-19T05:21:38.843Z",
+          "hash": "eefe5a5b145ac30f",
+          "type": "official"
+        },
+        {
+          "title": "NPCI announces increase in limit of UPI transaction from Rs 1 lakh to Rs 5 lakh - The Tech Outlook",
+          "url": "https://www.thetechoutlook.com/current-affairs/business/npci-announces-increase-in-limit-of-upi-transaction-from-rs-1-lakh-to-rs-5-lakh",
+          "content": "National Payments Corporation of India (NPCI), announced an increase in the transaction limit of certain payments using UPI to Rs 5 lakh. This will be effective from 16 September 2024. The earlier limit was Rs 1 lakh.\n\nThe categories for which the limit has been increased include Educational Services, IPOs, Hospitals, Tax Payments, and Government Securities.\n\nThe decision is likely taken to adhere to India’s effort to elevate the nation to a digital economy.",
+          "score": 0.58308464,
+          "retrievedAt": "2026-12-19T05:21:38.843Z",
+          "hash": "4be21734c1007b29",
+          "type": "other"
+        },
+        {
+          "title": "UPI's share in total digital payments in India grows to 83% in 2024 | Finance News - Business Standard",
+          "url": "https://www.business-standard.com/finance/news/upi-s-share-in-total-digital-payments-in-india-grows-to-83-in-2024-125012701372_1.html",
+          "content": "# UPI's share in total digital payments in India grows to 83% in 2024\n## In 2024 alone, India recorded 208.5 billion digital payment transactions\n### Also Read\nFor higher ticket-sized transactions—those exceeding Rs 2,000—UPI P2M grew at a CAGR of 109 per cent during the same five-year period, while UPI P2P recorded a CAGR of 57 per cent.\n\nThe National Payments Corporation of India’s (NPCI) low-value transaction payment method, UPI Lite, recorded 2.04 million transactions daily, valued at Rs 20.02 crore in December 2024. [...] There was a 13 per cent year-on-year increase in the average ticket size of a UPI Lite transaction, rising from Rs 87 in December 2023 to Rs 98 in December 2024.\n\n \n\n“When Paytm and PhonePe introduced UPI Lite on February 15, 2023, and May 2, 2023, respectively, a sustained increase in UPI Lite payment volumes and values was observed,” the RBI noted in its report.",
+          "score": 0.7745834,
+          "retrievedAt": "2026-12-19T05:21:39.694Z",
+          "hash": "ab4dab7f43bdadc7",
+          "type": "news"
+        },
+        {
+          "title": "UPI’s share in India’s digital payments surged to 83%: RBI report",
+          "url": "https://ddnews.gov.in/en/upis-share-in-indias-digital-payments-surged-to-83-rbi-report",
+          "content": "For higher ticket-sized transactions — those exceeding ₹2,000 — UPI P2M grew at a CAGR of 109 per cent during the same five-year period, while UPI P2P recorded a CAGR of 57 per cent.\n\nThe National Payments Corporation of India’s (NPCI) low-value transaction payment method, UPI Lite, recorded 2.04 million transactions daily, valued at ₹20.02 crore in December 2024.",
+          "score": 0.74539834,
+          "retrievedAt": "2026-12-19T05:21:39.694Z",
+          "hash": "8815e23c05cb65b3",
+          "type": "official"
+        },
+        {
+          "title": "UPI Achieves 99.2% Success Rate",
+          "url": "https://paytm.com/blog/payments/upi/upi-decline-rate-drops-to-0-8-global-expansion",
+          "content": "# UPI Achieves 99.2% Success Rate: NPCI Highlights the Success\n* Decline Rate Success: UPI technical decline rates have dropped from 10% in 2016 to 0.8% in 2024, reflecting improved infrastructure.\n* Enhanced Accessibility: Higher transaction caps on UPI Lite and UPI123Pay are expected to increase adoption.\n* Global Expansion: India's UPI model continues to gain traction internationally, with partnerships spanning Asia, Africa, and the Americas.\n* UPI Usage Surge: October 2024 saw record-breaking UPI transactions in both volume and value. [...] \n## Key Developments in UPI Ecosystem\n| Aspect | Details |\n| --- | --- |\n| Technical Decline Rate | Reduced from 8-10% (2016) to 0.7-0.8% (2024). |\n| UPI Lite Transaction Cap | Increased from ₹500 to ₹1,000 per transaction to facilitate low-ticket transactions. |\n| UPI123Pay Transaction Cap | Raised to ₹10,000 per transaction, up from ₹5,000, to enhance accessibility for feature phone users. | [...] \n## UPI Lite & UPI123 Pay to Boost Adoption\nThese features are expected to drive greater adoption of digital payments and further decrease reliance on cash in the country.\n\n## October 2024 UPI Performance\n\nThe growth of UPI continues at an unprecedented pace:\n* Total Transactions: 16.58 billion, a 10% increase from September 2024 (15.04 billion).\n* Transaction Value: ₹23.50 lakh crore, up 14% from ₹20.64 lakh crore in September.",
+          "score": 0.70659554,
+          "retrievedAt": "2026-12-19T05:21:39.694Z",
+          "hash": "1dabe39eabd627f4",
+          "type": "blog"
+        },
+        {
+          "title": "Incentive scheme for digital payments in Interim Budget 2024",
+          "url": "https://www.pwc.in/assets/pdfs/incentive-scheme-for-digital-payments-in-interim-budget-2024.pdf",
+          "content": "# 02Point of view (PoV)\nSource: NPCI\n\n• Enable the features of BHIM-UPI Lite and BHIM-UPI LiteX as a remitter The transaction volume of RuPay cards at PoS and e-commerce for January and and show at least 5% of BHIM-UPI P2M transactions on BHIM-UPI Lite or5 February 2024 was 174 million and 274.77 million for the same period in 2023. This BHIM-UPI LiteX during the last quarter.",
+          "score": 0.6630147,
+          "retrievedAt": "2026-12-19T05:21:39.694Z",
+          "hash": "fecf78e7945633b9",
+          "type": "research"
+        },
+        {
+          "title": "\"UPI Lite Set for Expansion: NPCI Mandates Withdrawal Feature to Boost Adoption and Global Reach\"",
+          "url": "https://www.linkedin.com/pulse/upi-lite-set-expansion-npci-mandates-withdrawal-boost-rastogi--ddycc",
+          "content": "# \"UPI Lite Set for Expansion: NPCI Mandates Withdrawal Feature to Boost Adoption and Global Reach\"\nWith over 17 billion UPI transactions recorded in January 2024 alone, India's digital payments ecosystem continues to expand at an unprecedented rate. However, a significant portion of these transactions—around 50%—are for small-value payments below ₹200. [...] To streamline these microtransactions and reduce the load on banking infrastructure, the Reserve Bank of India (RBI) introduced UPI Lite in September 2022.\n\nDesigned for faster and more reliable low-value payments, UPI Lite eliminates the need for UPI PINs, making everyday transactions like grocery purchases, metro recharges, and food payments seamless. As of 2024, more than 50 million users have adopted UPI Lite, signaling its growing importance in India's cashless economy.",
+          "score": 0.6400736,
+          "retrievedAt": "2026-12-19T05:21:39.694Z",
+          "hash": "0356a7963209db3f",
+          "type": "forum"
+        },
+        {
+          "title": "Can UPI Lite Solve India’s Offline Payment Problem? Here’s What You Need to Know",
+          "url": "https://www.bnxt.ai/blog/can-upi-lite-solve-indias-offline-payment-problem-heres-what-you-need-to-know",
+          "content": "# Can UPI Lite Solve India’s Offline Payment Problem? Here’s What You Need to Know\nApril 24, 2026\n\n•\n\n10 mins\n\nTable of Contents\n\nUPI processes over 400 million transactions daily. The NPCI puts the success rate at 90–95% which sounds solid until you do the math. Even a 5% failure rate at that volume means tens of millions of broken transactions every month, most of them dying on weak networks or during server timeouts. [...] \n## Key Advantages of UPI Lite Over Traditional UPI\n| Feature | Traditional UPI | UPI Lite |\n| --- | --- | --- |\n| Connectivity Requirement | Requires active internet connection | Works with low or no internet (supports offline transactions) |\n| Transaction Speed | Depends on network and bank response time | Instant, processed on-device |\n| Failure Rate | Higher in weak network areas | Very low due to reduced network dependency |\n| Authentication | Requires PIN for every transaction | No PIN for small-value payments |",
+          "score": 0.7668179,
+          "retrievedAt": "2026-12-19T05:21:41.066Z",
+          "hash": "f2b412e25c4421c2",
+          "type": "blog"
+        },
+        {
+          "title": "Has UPI Lite solved for small-value transactions in India?",
+          "url": "https://d91labs.substack.com/p/has-upi-lite-solved-for-small-value",
+          "content": "# How big a deal is this really?\nAccording to the latest data released by the National Payments Corporation of India (NPCI), the UPI platform with over 260 million users, recorded 6.8 billion transactions in September 2022, amounting to Rs 11.17 trillion, an 85% increase (y-o-y). About 54% of these transactions by value and 75% by volume are below Rs. 2004. The rise in digital transactions is increasing pressure on bank systems. [...] Despite significant upgrades to existing bank infrastructure, several of the top 50 remitter banks5 (in terms of volume of transactions on UPI) had technical declines of up to 15% as recently as August 20226. [...] This means that 1 out of every 6th or 7th UPI transaction was a failure because of system issues. Interestingly, the same banks also figure high in terms of business declines owing largely to incorrect pin entry and overshooting transaction limits which may be indicative of the high-frequency, lower-value nature of transactions that are common among the bank’s customers. The situation is still worse for smaller banks in the UPI ecosystem.",
+          "score": 0.7514658,
+          "retrievedAt": "2026-12-19T05:21:41.066Z",
+          "hash": "f1c998b1a7655f3e",
+          "type": "blog"
+        },
+        {
+          "title": "UPI Statistics 2026: India's Digital Payments Revolution",
+          "url": "https://venuelabs.com?p=159558",
+          "content": "# UPI Statistics 2026: India’s Digital Payments Revolution and Its Impact\n## UPI Lite: The Solution for Small-Value Transactions\n### High Volume, High Success\n1. Over 10 Million Transactions Are Processed Through UPI Lite Every Month: UPI Lite has quickly gained traction, processing millions of small-value transactions monthly. Paytm was an early adopter, with over 63% of all UPI Lite payments through Paytm QR codes originating from the Paytm app. Paytm Payments Bank alone has recorded 50 million UPI Lite transactions and a total transaction GMV of ₹280 crore. [...] \n2. Increased Transaction Limit: Recognizing its widespread popularity, the Reserve Bank of India recently increased the UPI Lite transaction limit from ₹200 to ₹500, further boosting its utility for everyday small payments.\n3. Exceptional Success Rate: UPI Lite boasts an impressive 99.9% success rate, even during peak transaction hours. This is largely due to its PIN-less nature, which reduces system load and speeds up processing.",
+          "score": 0.7483523,
+          "retrievedAt": "2026-12-19T05:21:41.066Z",
+          "hash": "917941f0cebc3ac9",
+          "type": "other"
+        },
+        {
+          "title": "UPI Market Share & Growth Statistics (2025)",
+          "url": "https://www.demandsage.com/upi-statistics",
+          "content": "# UPI Market Share & Growth Statistics (2025)\n## UPI Lite Stats\n### 8) Over 10 Million Transactions Are Processed Through UPI Lite Every Month\nSource: Live mint.\n\n### 9) UPI Lite Has A Success Rate Of 99.9%\n\nDuring peak hours, there is a massive load on the UPI ecosystems.\n\nHowever, with UPI Lite, no pin is needed, and a ticket-sized UPI transaction can be quickly made. Hence, its success rate is 99.9%, even during peak hours.\n\nSource: Economic Times.\n\n## Which Bank Has The Most Share In UPI?\n\nState Bank of India holds the highest share in the UPI market, with over 4 billion transactions.",
+          "score": 0.7424217,
+          "retrievedAt": "2026-12-19T05:21:41.066Z",
+          "hash": "6e1581fed45476c2",
+          "type": "other"
+        },
+        {
+          "title": "Medium",
+          "url": "https://medium.com/@sidharthgupta962/upi-lite-101-for-small-value-transactions-in-india-887aed8b7cc9",
+          "content": "# UPI LITE 101: For small value transactions in India\n## Understanding why UPI Lite’s existence is required ?\nToday, UPI covers monthly transactions worth ~₹1300 Bn and processes ~₹8000 Mn count of transactions which constitutes more than half of all digital payment volumes in the country. Interestingly, P2P transactions constituted 76.83% and P2M transactions constituted 23.17% of the total UPI transactions. This scale demands optimism, it increases the pressure on the bank systems which is one of the prime reasons behind the failures of UPI transactions. [...] There are two kinds of failures happens during a UPI payment — technical & business decline. The average transaction success rates for the top 50 remitter banks was 89.79% for the month of Feb 2023. The majority of the failures were accounted by Business Declines (BD) - 7.89%, i.e. “due to inputting an incorrect pin, incorrect beneficiary account etc., or other business reasons such as exceeding per day transaction limit”. Take these away, and the Technical Declines (TD), i.e. [...] “due to downtime of the remitter banks and network issues on bank or NPCI’s end”, still contributes for 2.31% of failures in absolute terms.\n\nTop 50 Remitter Banks Performance by NPCI.\n\nAs per NPCI Circular NPCI /UPI/OC №138/2021–22 dated on March 16, 2022, 75% of the total volume of retail transactions (including cash) in India are below ₹100. Further, 50% of the total share of UPI transactions are having a transaction value less than ₹200.",
+          "score": 0.7392342,
+          "retrievedAt": "2026-12-19T05:21:41.066Z",
+          "hash": "61632783f1449a03",
+          "type": "blog"
+        },
+        {
+          "title": "Integrating Auto-Replenishment with UPI Lite: A Step Towards Seamless Digital Payments – Jurists' Junction",
+          "url": "https://juristsjunction.wordpress.com/2024/06/30/integrating-auto-replenishment-with-upi-lite-a-step-towards-seamless-digital-payments",
+          "content": "# Integrating Auto-Replenishment with UPI Lite: A Step Towards Seamless Digital Payments\nUPI Lite was brought to cater small value digital transactions and to promote digital payments in remote areas where internet connectivity is limited. Its low adoption rate among people negates the above intention. Further, it indicates several possible explanations for less popularity of UPI Lite among people. [...] Further, the process to retrieve funds from UPI Lite wallet on a lost device is also challenging which discourages people from embracing UPI Lite.\n\nFurthermore, while offline debit transactions can be done using UPI Lite, credit transactions require an online connection. Therefore, the requirement for an online connection for credit transactions limits its potential for promoting digital payments in semi-urban and rural areas where internet penetration is limited. [...] However, given its low adoption rate, it appears that people are either unaware of UPI Lite or not satisfied with its features which raise concerns over its reach among people. In the past, to promote UPI Lite, RBI raised the single transaction limit from Rupees 200 to 500. However, there are still certain gaps that need to be addressed to make it more popular among people.",
+          "score": 0.68479127,
+          "retrievedAt": "2026-12-19T05:21:42.342Z",
+          "hash": "898eab4efdad432f",
+          "type": "blog"
+        },
+        {
+          "title": "How UPILite is Transforming Offline UPI Transactions Across India",
+          "url": "https://www.frugaltesting.com/blog/how-upilite-is-transforming-offline-upi-transactions-across-india",
+          "content": "# Challenges and future scope of UPILite in digital payments\nChallenges of UPI Lite in Digital Payments:\n\nUPI Lite, despite its simplicity and offline utility, faces several challenges that impact large-scale adoption and user trust. These hurdles are primarily linked to ecosystem limitations and feature constraints.\n\nUPI Lite Challenges and Targeted Solutions for Better Adoption [...] \n- Restrictive daily and transaction limits: With a low daily limit and a capped maximum limit for each single transaction, UPI Lite struggles to replace debit cards or regular online payments for many users.\n- Limited compatibility with apps: UPI Lite works only with selected UPI-enabled apps, like the BHIM App, reducing its reach compared to other digital payment solutions. [...] \n- Offline sync delays: While it supports instant payments, transactions conducted without the internet may not reflect immediately in bank accounts, leading to confusion and reduced transparency.\n- Digital divide and user awareness: In regions with weak infrastructure, the digital divide affects adoption. Many users are still unfamiliar with mobile wallets and require support to adopt cashless payment tools confidently.",
+          "score": 0.66909647,
+          "retrievedAt": "2026-12-19T05:21:42.342Z",
+          "hash": "8465bd22d14cce5d",
+          "type": "blog"
+        },
+        {
+          "title": "UPI Lite: Filling the Gaps in UPI (#61) - by Prince Jain",
+          "url": "https://uniteconomics.substack.com/p/upi-lite-filling-the-gaps-in-upi",
+          "content": "This scale demands high optimism. But wearing the hat of a skeptic, we can notice the trade-offs this growth comes with. Most visibly, the increased costs borne by platform stability, a guardrail many payment methods rarely compromise on.\n\nFor UPI, this translates into a low transaction approval rate than desired. For instance, in Feb ’23, the average transaction approval rate for the top 50 remitter banks was 91.76%. [...] This break in the experience did not go unnoticed by the regulators. NPCI has released tens of circulars with processes to optimise approval rates. But we are yet to reach any definite solution to the problem that could allow a 99%+ confidence.  \nUntil, in Sept ’22, the RBI launched a solution that would improve approval speed and resolve success rate worries for low-value transfers - UPI Lite. [...] Within the first three months of its launch, UPI Lite had seen only 0.66Mn transactions. This low adoption was largely due to the absence of the functionality on the popular UPI apps, and a low push for adoption of the same by the leading issuers, apps, or regulatory bodies.",
+          "score": 0.6617043,
+          "retrievedAt": "2026-12-19T05:21:42.342Z",
+          "hash": "74ac1e215c5f014b",
+          "type": "blog"
+        },
+        {
+          "title": "UPI Lite vs Normal UPI: Small Payment Guide",
+          "url": "https://allblogs.in/post/upi-lite-vs-normal-upi-small-daily-payments-india",
+          "content": "Busy counters are where slow UPI feels most annoying. UPI Lite can be useful for small payments at crowded shops, railway-station stalls, parking counters and local markets.\n\nIf your bank statement is full of tiny UPI entries, UPI Lite can help because your statement generally shows the top-up, while detailed Lite spends are visible inside your payment app.\n\nDo not use UPI Lite as your default for everything. [...] UPI Lite is not the right choice for rent, EMIs, school fees, bills, insurance or important transfers.\n\nIf money appears debited but the merchant has not received confirmation, check status first. Paying again immediately can create duplicate-payment confusion.\n\nYou may need your UPI PIN to add money to Lite, but nobody needs to know your PIN. Never share it.\n\nIf your phone does not have a screen lock, do not keep money in UPI Lite. Your phone security is part of your payment security.",
+          "score": 0.60743034,
+          "retrievedAt": "2026-12-19T05:21:42.342Z",
+          "hash": "fa1de3401e86bd6e",
+          "type": "other"
+        },
+        {
+          "title": "Two Ways To Boost The Adoption Of UPI Lite – GTM360 Blog",
+          "url": "https://gtm360.com/blog/2024/11/13/two-ways-to-boost-the-adoption-of-upi-lite",
+          "content": "# Two Ways To Boost The Adoption Of UPI Lite\nThere were some consumers who presumably felt that INR 2,000 was a small amount, didn’t worry about forfeiting interest and making payments without PIN, and signed up for UPI Lite.\n\nHowever, there weren’t too many of them, ergo UPI Lite flopped.\n\n> UPI Lite has not gained significant traction.\n>\n> – Economic Times\n\nWithout the expected top cover from UPI Lite, bank networks are choked, according to Economic Times.\n\nA solution is desperately required. [...] Bankers and the media have nailed the low balance (INR 2,000) and transaction limit (INR 500) for the lackluster performance of UPI Lite. To remedy it, RBI has recently increased the balance and transaction limit on UPI Lite to INR 5,000 and INR 1,000 respectively.\n\nThis is simplistic action that misses the real reasons for the failure of UPI Lite, and might actually backfire. [...] FOOTNOTES:\n2. I’d heard that UPI Lite would work without Internet connection. While that’s true after you scan the QR code at a merchant establishment, my Walmart PhonePe UPI app required Internet to scan the QR. This is the chief reason why I deleted my UPI Lite wallet.\n3. Although it’s a Cash on Delivery consignment, a substantial number of COD orders are paid for with digital payments, just at the point of delivery, ergo the term e-COD.",
+          "score": 0.5997782,
+          "retrievedAt": "2026-12-19T05:21:42.342Z",
+          "hash": "898ab6047716c98c",
+          "type": "blog"
+        },
+        {
+          "title": "UPI Lite · Anirudh Shrinivas",
+          "url": "https://anirudhux.com/work/phonepe-upi-lite",
+          "content": "# UPI Lite\n## The Problem Space\n* Infrastructure strain: high volumes of micro-transactions frequently overloaded banks' Core Banking Systems (CBS), leading to server timeouts and failed payments during peak hours.\n* User friction: users had to enter a 4- or 6-digit PIN for every minor transaction, slowing the payment down at busy merchant counters.\n* Cluttered bank statements: passbooks were overwhelmed with dozens of small daily transactions, making financial tracking and reconciliation difficult.",
+          "score": 0.65808797,
+          "retrievedAt": "2026-12-19T05:21:43.170Z",
+          "hash": "47ba4b99200839c1",
+          "type": "forum"
+        },
+        {
+          "title": "Medium",
+          "url": "https://medium.com/authncapture/73-upi-lite-d002ea05864d",
+          "content": "# 73. UPI Lite\nIn the online space there are only a handful of sectors where the majority of transactions are less than Rs.200. To name a few: Gaming, mobile Recharge, quick commerce (to some extent)\n\nFor now, UPI Lite is not supported for online merchants (P2M).\n\nOnce done, UPI Lite will solve few of the problems related to SRT, scalability and availability.\n\nDifference between UPI Lite and Digital/mobile wallets\n\nI know you would ask this… so here you go.",
+          "score": 0.5963156,
+          "retrievedAt": "2026-12-19T05:21:43.170Z",
+          "hash": "efa12d584a2ec8b9",
+          "type": "blog"
+        },
+        {
+          "title": "UPI Lite adoption remains low despite advantages, potential, ETBFSI",
+          "url": "https://bfsi.economictimes.indiatimes.com/news/fintech/upi-lite-adoption-remains-low-despite-advantages-potential/100602118",
+          "content": "# UPI Lite adoption remains low despite advantages, potential\nIn May, PhonePe, a popular digital payments platform, incorporated UPI Lite into its system. This new feature allows users to conduct small-value transactions without entering a personal identification number (PIN).  \n  \nExperts believe that UPI Lite presents an opportunity for banks to boost their revenue by treating it as a prepaid wallet and implementing a merchant discount fee.  \n  \nUnburdening banks' systems [...] Advt\n\nHowever, UPI's rapid growth also highlighted some of its shortcomings. Since UPI transactions happen directly from an account, they hit a bank's core banking solution (CBS) software, which is not designed to process such a massive volume of transactions. Some of these CBS platforms are based on technology and software developed in the 1990s and are not designed to handle such a load. This resulted in a large number of transaction failures in 2020 and 2021. [...] Following this, NPCI and RBI mandated that banks invest in servers and CBS to manage the high volumes.  \n  \nWhy UPI Lite?  \n  \nTo alleviate this burden on the banking system, the NPCI designed UPI Lite, which was launched by the RBI in September 2022. UPI Lite is a virtual on-device wallet within the same UPI account, designed for transactions below INR200. The system does not require a UPI PIN, making transactions faster and smoother, with lower chances of failure.",
+          "score": 0.5739172,
+          "retrievedAt": "2026-12-19T05:21:43.170Z",
+          "hash": "9347080ce4abcde6",
+          "type": "news"
+        }
+      ]
+    },
+    "competitors": {
+      "searches": [
+        "UPI circle delegate payments feature India",
+        "UPI lite wallet auto top up limit NPCI",
+        "UPI apps pin less payment features transaction limits",
+        "Google Pay PhonePe Paytm one click UPI payment India",
+        "payment gateway friction reduction UPI checkout India liability",
+        "Razorpay Cashfree UPI intent flow authentication rules NPCI",
+        "UPI lite adoption failure reasons India",
+        "RBI ban on pin less UPI payments security risks",
+        "Google Pay UPI lite automatic pinless payments",
+        "PhonePe UPI lite automatic pinless payments",
+        "Paytm UPI lite automatic pinless payments",
+        "BHIM UPI lite automatic pinless payments",
+        "Zepto UPI lite automatic pinless payments",
+        "Blinkit UPI lite automatic pinless payments",
+        "Amazon Pay UPI lite automatic pinless payments",
+        "Cred UPI lite automatic pinless payments",
+        "UPI wallet for small transactions India",
+        "zero pin UPI payments India"
+      ],
+      "results": [
+        {
+          "title": "UPI Circle in 2026: NPCI's Delegate Payments Feature Explained for Indian Families, SMBs and Fintech Builders",
+          "url": "https://www.techassistant.co.in/blogs/upi-circle-delegate-payments-india-guide-2026",
+          "content": "# UPI Circle in 2026: NPCI's Delegate Payments Feature Explained for Indian Families, SMBs and Fintech Builders\n## UPI Circle: One UPI Account, Many Trusted Spenders\nUPI Circle — sometimes called \"Delegate Payments\" — is the NPCI feature that finally lets one Indian bank account power multiple authorised spenders without sharing the underlying credentials. Announced in 2024, rolled out across major UPI apps through 2025, and broadly mainstream by 2026, it is the most important UPI launch since UPI Lite. If your business serves Indian families, gig workers, or small teams, this is the feature that quietly changes how money moves in your customer's life. [...] \n## How It Actually Works on the Phone in 2026\n1. Primary opens the UPI app → Profile → \"UPI Circle\" or \"Family / Delegate Payments\".\n2. Adds secondary by mobile number or UPI ID.\n3. Sets mode (full / partial), monthly limit, and per-transaction cap.\n4. Secondary receives a notification, accepts the invitation, and gets a \"delegated\" UPI ID (e.g. name@upicircle).\n5. Secondary scans QR or pastes a UPI ID, hits Pay.\n6. Either the primary auto-debits (full mode) or approves on their phone (partial mode). [...] \n## What This Means for Indian Merchants and SMBs\n* Higher conversion at family-spend categories. Grocery, pharmacy, school fees, mobile recharge — categories where the spender and the account-holder are different people — see measurable conversion lift after the family activates UPI Circle.\n* Cleaner KYC trail. Each delegated transaction carries the secondary's identity in the metadata. For pharmacy and healthcare merchants, this is genuinely useful for prescription-linked tracking.",
+          "score": 0.83508044,
+          "retrievedAt": "2026-12-19T05:21:40.826Z",
+          "hash": "1af664e674856ed5",
+          "type": "other"
+        },
+        {
+          "title": "UPI Circle: Delegate Payments by NPCI | Satyam Sinha posted on the topic | LinkedIn",
+          "url": "https://www.linkedin.com/posts/satyam-sinha-6032019_fintalks-upi-delegatepayments-activity-7232050517340827649-Cih-",
+          "content": "# UPI Circle: Delegate Payments by NPCI\nFinTalks: The National Payments Corporation Of India (NPCI) has introduced a new ‘UPI Circle’ feature on its Unified Payments Interface (UPI) platform. This feature allows primary UPI account holders to delegate payment responsibilities to trusted secondary users securely. UPI Circle-Delegate Payments is a feature where a UPI user acts as a primary link with their trusted secondary users on their UPI App for either partial or complete delegation. [...] 📍 Secondary User: A trusted individual granted partial or full access to the account to make payments.   UPI Circle enables two types of delegation:   📍 Full Delegation: The primary user authorises the secondary user to initiate and complete transactions within predefined spending limits without requiring further approval.   📍 Partial Delegation: The secondary user can initiate transactions, but the primary user must authenticate and finalise the payment using their UPI PIN.",
+          "score": 0.8213309,
+          "retrievedAt": "2026-12-19T05:21:40.826Z",
+          "hash": "3710aa5124e47b03",
+          "type": "forum"
+        },
+        {
+          "title": "What is UPI Circle? How it Works & Who Can Use",
+          "url": "https://business.phonepe.com/articles/upi-circle-what-it-is-how-it-works-and-who-can-use-it",
+          "content": "# UPI Circle: What It Is, How It Works & Who Can Use It\n## What Is UPI Circle? Understanding Delegated Payments\nUPI Circle is a National Payments Corporation of India (NPCI) feature that allows a primary account holder to delegate payment capabilities to trusted secondary users without sharing bank credentials. It enables secure, delegated payments, allowing dependents like children or elderly parents to make digital transactions up to ₹15,000 per month from the primary user's account.\n\nKey Aspects of UPI Circle (Delegated Payments)",
+          "score": 0.81888163,
+          "retrievedAt": "2026-12-19T05:21:40.826Z",
+          "hash": "e21f3479ddeb4b67",
+          "type": "company"
+        },
+        {
+          "title": "Introduction of UPI Circle: Delegated Payments for secondary users",
+          "url": "https://taxguru.in/finance/introduction-upi-circle-delegated-payments-secondary-users.html",
+          "content": "The National Payments Corporation of India (NPCI) has introduced “UPI Circle,” a new feature allowing primary UPI users to delegate payment tasks to trusted secondary users. This initiative, endorsed in an August 2023 steering committee meeting, aims to enhance the digital payment experience for users who currently rely on cash. With UPI Circle, primary users can fully or partially delegate payment tasks.",
+          "score": 0.8174288,
+          "retrievedAt": "2026-12-19T05:21:40.826Z",
+          "hash": "32e7ba67d878964a",
+          "type": "other"
+        },
+        {
+          "title": "What is UPI Circle? Limits and Step-by-Step Setup",
+          "url": "https://www.marketcalls.in/personal-finance/what-is-upi-circle-and-how-to-set-it-up-a-step-by-step-guide.html",
+          "content": "UPI Circle is an NPCI feature that lets a primary UPI user allow up to five trusted people (family, a helper, a driver) to pay from the primary user’s bank account. You either set a monthly spending limit (full delegation, capped at ₹15,000 a month and ₹5,000 per payment) or approve every payment with your UPI PIN (partial delegation). Here is how it works, the limits, and the step-by-step setup. [...] In August 2024, the National Payments Corporation of India (NPCI) introduced UPI Circle, a feature designed to enhance financial inclusion by allowing primary UPI users to delegate payment responsibilities to trusted secondary users. This feature allows users to share their UPI access with trusted family members or friends, facilitating transactions for those who might not have their own UPI-linked bank account.\n\nUPI Circle lets a primary UPI user delegate payments to trusted secondary users [...] UPI Circle lets a primary UPI user delegate payments to trusted secondary users\n- Partial delegation (approve every payment): the secondary user only raises a request and you complete it with your UPI PIN.\n- A newly added member is limited to ₹5,000 in the first 24 hours.\n- BHIM, Google Pay and PhonePe all offer UPI Circle; menus differ slightly, the rules are NPCI’s.\nThis article explores what UPI Circle is, its benefits, and provides a step-by-step guide to setting it up.",
+          "score": 0.817283,
+          "retrievedAt": "2026-12-19T05:21:40.826Z",
+          "hash": "5ca5e4744c0d3a86",
+          "type": "other"
+        },
+        {
+          "title": "Auto Top-Up for UPI Lite Launching on October 31 | NPCI Update",
+          "url": "https://paytm.com/blog/payments/upi/upi-lite-auto-top-up-feature",
+          "content": "# NPCI Introduces Auto Top-Up for UPI Lite from October 31\n* Auto top-up for UPI Lite will be available from October 31, 2024, allowing users to reload their balance automatically.\n* UPI Lite lets users keep a maximum balance of ₹2,000 for small, PIN-less transactions.\n* The feature is designed for quick payments under ₹500, making everyday transactions easier.\n* Users can cancel the auto top-up option whenever they want.\n* Users can perform up to five auto top-ups per day on their UPI Lite account. [...] \nThis new feature is designed to make PIN-less transactions under ₹500 more seamless, with a maximum UPI Lite balance limit of ₹2,000. Importantly, users won’t be able to exceed this balance limit even with the auto top-up feature. The circular also highlights that users can also cancel the auto top-up anytime.\n\nHow to Set Up UPI Lite Account on Paytm?\n\nKey directives from the NPCI include: [...] \n## What is UPI Lite?\nUPI Lite is a simplified version of the Unified Payments Interface (UPI) designed for small-value transactions. It allows users to make quick, PIN-less payments for amounts typically under ₹500 without using their main bank account directly. Instead, UPI Lite works by maintaining a wallet-like balance, with a maximum limit of ₹2,000 at any given time.",
+          "score": 0.8221891,
+          "retrievedAt": "2026-12-19T05:21:42.612Z",
+          "hash": "e289b142a4b44f38",
+          "type": "blog"
+        },
+        {
+          "title": "What is auto top-up of UPI Lite? New feature to be rolled out from Oct 31 — all you need to know | Mint",
+          "url": "https://www.livemint.com/money/personal-finance/what-is-auto-top-up-of-upi-lite-key-details-of-new-feature-to-be-added-from-oct-31-npci-rbi-digital-payments/amp-11726142635168.html",
+          "content": "If you are using UPI Lite for small-value transactions, then there is good news for you. Starting October 31, you will be able to use auto top-up option for reloading the amount of your choice in your UPI Lite account.\n\nBy issuing a circular dated August 27, the National Payments Corporation of India (NPCI) has announced that this UPI Lite feature will soon go live with effect from October 31 this year. [...] The UPI Lite balance will be automatically reloaded by an amount chosen by the user. This is meant to facilitate the PIN-less transactions below ₹500 with a maximum UPI Lite balance limit of ₹2,000 at any point of time.\n\nHowever, it is vital to note that the reloading will not lead to exceeding of UPI Lite balance limit, which is ₹2,000.\n\nAdditionally, the users will also be able to revoke the auto top-up mandate at any time, reads the NPCI circular.",
+          "score": 0.8178656,
+          "retrievedAt": "2026-12-19T05:21:42.612Z",
+          "hash": "69ee67fb14fe5776",
+          "type": "news"
+        },
+        {
+          "title": "NPCI Raises UPI Lite Limits From Rs 500 to Rs 1000 And Introduces Auto Top-Up From This Date | Times Now",
+          "url": "https://www.timesnownews.com/business-economy/personal-finance/npci-raises-upi-lite-limits-from-rs-500-to-rs-1000-and-introduces-auto-top-up-from-this-date-article-114940270",
+          "content": "The upper limit for UPI lite transactions has increased from Rs. 500 to Rs. 1000 which can be done without entering a PIN. The maximum limit of wallet balance has also increased to Rs, 5,000 from Rs. 2,000. What doesn’t change is the daily transaction limit which still stands at Rs. 4,000. [...] The auto top-up function automatically recharges a user's UPI Lite account when the balance goes under a set limit. Users have the option to choose their desired top-up sum on their UPI app, with a maximum of five automated recharges daily. NPCI introduced this feature on August 27, 2024. They introduced this auto top-up functionality intending to support swift PIN-less payments below Rs. 500. [...] Users must establish a mandate on their UPI app to enable auto top-up, allowing automatic transfers from their bank account to their UPI Lite wallet. Users have the choice to cancel the mandate whenever they want, allowing them to maintain control. Security in online small-value transactions will be assured by features like daily transaction limits and monitored usage.",
+          "score": 0.81640637,
+          "retrievedAt": "2026-12-19T05:21:42.612Z",
+          "hash": "f66c61aaa6a1d8e0",
+          "type": "other"
+        },
+        {
+          "title": "UPI transaction limit, auto top-up changes: New rules come into effect from November 2024 - Personal Finance | ET Now",
+          "url": "https://www.etnownews.com/personal-finance/upi-transaction-limit-auto-top-up-changes-new-rules-come-into-effect-from-november-2024-article-114905238",
+          "content": "# UPI transaction limit, auto top-up changes: New rules come into effect from November 2024\n## Starting November 1, 2024, the National Payments Corporation of India (NPCI) has enhanced UPI Lite with an auto top-up feature and higher transaction limits. These changes aim to streamline small-value digital payments, offering a smoother experience with quicker, PIN-free transactions and increased wallet capacity.\n\nStock Logo\n\nAuthored by: Gunjan Rajput\n\nUpdated Nov 3, 2024 12:54 IST [...] To make digital payments smoother, NPCI introduced an auto top-up feature, which automatically refills a user’s UPI Lite wallet once the balance dips below a set threshold. Users can predefine the recharge amount and limit recharges to five times a day, ensuring continuous access to quick, low-value payments. [...] \"UPI LITE enhances the user experience by allowing PIN less transactions under 1500 with a maximum UPI LITE balance limit of 12000 at any point of time,NPCI stated. “To further augment the UPI LITE user experience, Auto Top-up on UPI LITE is being introduced With this new feature, the UPI LITE balance will automatically be reloaded by an amount chosen by the user not exceeding UPI LITE balance limit, whenever the balance falls below a minimum limit set by them.\"",
+          "score": 0.8112278,
+          "retrievedAt": "2026-12-19T05:21:42.612Z",
+          "hash": "2a9e739e856b7593",
+          "type": "other"
+        },
+        {
+          "title": "New limits of UPI Lite transactions come into effect on THIS date, check details here | Mint",
+          "url": "https://www.livemint.com/money/personal-finance/new-limits-of-upi-lite-transactions-come-into-effect-on-this-date-check-details-here-11740813764221.html",
+          "content": "Customer will have the option to set auto top up for limit replenishment as per NPCI circular ‘Introduction of Auto Top-up on UPI Lite’. Currently the transaction limit is ₹500 which is being raised to ₹1,000. Total limit at any point in time has been raised from ₹2,000 to ₹5,000.\n\nNPCI circular states that all the members are supposed to make the necessary changes pertaining to limit increase immediately i.e., date of circular on Feb 27, 2025. [...] Notably, NPCI, on Aug 27, introduced auto top-up on UPI Lite. The auto top-up allows balance to be reloaded by any amount chosen by the user, not exceeding UPI Lite balance limit, which was ₹2,000 now but now been raised to ₹5,000.\n\nSending money via UPI Lite is quite simple and straight forward. One has to just open the UPI Lite app, and opt to pay. Then, you can enter the amount that can be sent successfully without having to enter the UPI PIN.",
+          "score": 0.8080672,
+          "retrievedAt": "2026-12-19T05:21:42.612Z",
+          "hash": "b3d29b5354d50439",
+          "type": "news"
+        },
+        {
+          "title": "NPCI Introduces Tap-to-Pay for UPI: Limits, Offline Mode, and 'My UPI' Dashboard Explained",
+          "url": "https://gadgetsnow.indiatimes.com/tech-news/npci-introduces-tap-to-pay-for-upi-limits-offline-mode-and-my-upi-dashboard-explained/articleshow/134047384.cms",
+          "content": "of India (NPCI) has introduced the UPI Tap and Pay feature, enabling offline UPI payments through NFC technology. Users can make PIN-less transactions up to ₹5,000 when connected, and up to ₹500 in offline mode using UPI Lite X. The new My UPI platform NPCI has launched provides a unified dashboard for managing transactions, autopay mandates, and fraud protection through the FiMI AI model. [...] I started my journalism journey in 2015, and over the years, I’ve learned that the best tech stories are not always about the newest gadget, but about why it matters to you. Read More Key Highlights • Transaction Limits: UPI Tap and Pay allows ₹5,000 PIN-less payments when online; offline UPI payments via UPI Lite X are capped at ₹500 per transaction with a ₹2,000 wallet balance. [...] It was announced by Reserve Bank of India Governor Sanjay Malhotra at the Global Fintech Fest 2026 in Mumbai. What are the transaction limits for UPI Tap and Pay? The UPI Tap and Pay feature allows PIN-less payments of up to ₹5,000 for online transactions. For offline transactions using UPI Lite X, payments are limited to ₹500 per transaction with a maximum wallet balance of ₹2,000 and a daily cumulative limit of ₹4,000.",
+          "score": 0.80746067,
+          "retrievedAt": "2026-12-19T05:21:43.568Z",
+          "hash": "4ccbc738c1167662",
+          "type": "other"
+        },
+        {
+          "title": "Is It Safe to Use UPI Payment Apps for Money Transactions",
+          "url": "https://paytm.com/blog/payments/upi/is-it-safe-to-use-upi-payment-apps-for-money-transactions",
+          "content": "# Understanding UPI Transaction Limits\n- UPI Lite: For smaller, everyday transactions, UPI Lite allows payments of up to ₹1,000 without needing to enter your UPI PIN. This makes quick payments faster and more convenient. [...] \n- UPI AutoPay: This feature is useful for recurring payments like utility bills or subscriptions. For debits up to ₹15,000, you don’t need to enter your PIN after setting up the mandate. For certain categories like mutual fund SIPs, insurance premiums, and credit card bill payments, the limit without PIN is higher, up to ₹1 lakh per debit. Remember, creating a UPI AutoPay mandate always requires your UPI PIN once for authorization. You receive [...] \nHere’s a quick overview of common UPI limits:\n| Transaction Type | Maximum Amount Per Day | PIN Requirement | Notes |\n|---|---|---|---|\n| UPI Lite | ₹1,000 | Not required | For individual transactions |\n| UPI AutoPay (per debit) | ₹15,000 | Not required (after mandate creation) | Mandate creation always needs PIN |\n| UPI AutoPay (select categories) | ₹1 lakh | Not required (after mandate creation) | For SIPs, insurance, credit card bills |",
+          "score": 0.7834919,
+          "retrievedAt": "2026-12-19T05:21:43.568Z",
+          "hash": "c2a354c97fa5e6ce",
+          "type": "blog"
+        },
+        {
+          "title": "Maximum Limit of UPI: Per Day Transfer, Merchant & Bank Limits",
+          "url": "https://www.upiapps.in/general/maximum-limit-of-upi",
+          "content": "# UPI Lite: Lower Limits for Small-Value Payments\nUPI Lite is designed for quick payments without entering a UPI PIN for transactions below ₹1,000. This makes it useful for places such as tea stalls, snack vendors, parking facilities, and small retail counters where payments are usually under ₹500.\n\n## UPI Transaction Limits for Different Apps\n\nThe maximum limit of UPI transactions is generally similar across major payment apps, as these platforms follow the limits defined by NPCI and the user’s bank. [...] The table below compares the common limits.\n| UPI App | Maximum Daily Transfer Limit | Maximum Transactions per Day |\n|---|---|---|\n| Google Pay | ₹1,00,000 | Up to 20 transactions |\n| PhonePe | ₹1,00,000 | Up to 20 transactions |\n| Paytm | ₹1,00,000 | Up to 20 transactions |\n| Amazon Pay UPI | ₹1,00,000 | Up to 20 transactions |\n| BHIM App | ₹1,00,000 | Up to 20 transactions |",
+          "score": 0.77390057,
+          "retrievedAt": "2026-12-19T05:21:43.568Z",
+          "hash": "9ab112a66d94ce14",
+          "type": "other"
+        },
+        {
+          "title": "upi lite features: Latest News & Videos, Photos about upi lite features | The Economic Times - Page 1",
+          "url": "https://economictimes.indiatimes.com/topic/upi-lite-features",
+          "content": "# UPI LITE FEATURES\n## RBI increases UPI Lite per transaction limit to Rs 1000, up from Rs 500\n## Paytm shares hit 52-week high as fintech rolls out UPI Lite auto top-up for small payments\n\n  Paytm shares surged over 4% to reach a 52-week high of Rs 939 on Monday after announcing the launch of an automatic top-up feature for its UPI LITE service. This feature enables PIN-less transactions for payments under Rs 500. Currently available to select Yes Bank and Axis Bank users, it automatically recharges the UPI LITE balance when it falls below a set limit.",
+          "score": 0.77321637,
+          "retrievedAt": "2026-12-19T05:21:43.568Z",
+          "hash": "1d28519c558f7304",
+          "type": "news"
+        },
+        {
+          "title": "What Is UPI Lite - Transaction Limits, Daily Caps & Usage Rules",
+          "url": "https://www.herofincorp.com/blog/upi-lite-transaction-limit",
+          "content": "# UPI Lite Transaction Limits: Daily Caps and Usage Rules Explained\n## UPI Lite X: Offline Transactions Simplified\nUPI Lite X is the next evolution of UPI Lite. It extends the benefits of making small transactions without a PIN, but in this case, even without the need for an internet connection. It uses NFC technology to make payments. The limits of this payment method are as follows:\n* Limit per payment - ₹500\n* Daily offline limit - ₹2,000 [...] \n## Differences Between UPI Lite and Standard UPI\n| Parameters | UPI LITE | UPI |\n| --- | --- | --- |\n| Per transaction limit | ₹1,000 | Up to ₹1 lakh (varies by bank) |\n| Daily cap | ₹10,000 | Depends on individual bank rules |\n| PIN requirement | No PIN needed | PIN required for every payment |\n| Internet requirement | Optional (Lite X works offline) | Always needed |\n| Transactions shown in the bank statement | Only top-ups and refunds | Every transaction is listed |\n| Receiving funds | Not supported (yet) | Supported | [...] \n## UPI Lite vs. Regular UPI Enhanced Limits\nUPI Lite reduces bank processing load by managing small, frequent payments through a preloaded wallet. It allows PIN-less transactions up to ₹1,000, capped at a ₹5,000 wallet balance. Meanwhile, Lite X handles offline payments up to ₹500.",
+          "score": 0.76942694,
+          "retrievedAt": "2026-12-19T05:21:43.568Z",
+          "hash": "8e4b9110dfd7699e",
+          "type": "blog"
+        },
+        {
+          "title": "https://indiansmmservices.com/ja/blog/smm-panel-upi-payment--google-pay-phonepe-paytm",
+          "url": "https://indiansmmservices.com/ja/blog/smm-panel-upi-payment--google-pay-phonepe-paytm",
+          "content": "# Which UPI Apps Does IndianSMMServices Accept?\nGoogle Pay (GPay): Open Google Pay, tap \"Scan any QR code\" or use the UPI ID shown at checkout. Payment confirms in seconds and your panel balance updates immediately.\n\nPhonePe: Open PhonePe, select \"Scan QR\" or enter the UPI ID manually. Works with any bank account linked to PhonePe. Instant settlement.\n\nPaytm: Paytm UPI, Paytm Wallet, and Paytm Bank transfers all accepted. Choose whichever has funds available — all three route to the same payment gateway. [...] \n# How to Pay via UPI on IndianSMMServices — Step by Step\nStep 4: Scan the QR code or copy the UPI ID. A QR code and UPI ID will appear on screen. On your phone, open Google Pay, PhonePe, Paytm, or any UPI app. Either scan the QR code or select \"Pay UPI ID\" and enter the ID shown.\n\nStep 5: Confirm the payment in your UPI app. Enter the amount, add a note if required, and enter your UPI PIN to confirm. The transaction typically completes in under 10 seconds.",
+          "score": 0.7444706,
+          "retrievedAt": "2026-12-19T05:21:44.961Z",
+          "hash": "6bb11d2e7af1f85d",
+          "type": "blog"
+        },
+        {
+          "title": "Google Pay vs PhonePe vs Paytm – What’s the Real Difference?",
+          "url": "https://www.youtube.com/watch?v=XKIF2OAefPw",
+          "content": "# Google Pay vs PhonePe vs Paytm – What’s the Real Difference?\n## Transcript\nThis video will explain how Google Pay differs from Phone Pe and Paytm. Google Pay focuses on simple and safe payments. Phone Pe focuses on many services in one app. Paytm focuses on wallet payments and offline usage. First point is core purpose. Google Pay is built mainly for fast and secure UPI payments. It does not try to do too many things. Phone Pe is built as an all-in-one app along with payments. It offers many extra services. [...] Paytm started as a wallet app and later added UPI and other services. Second point is UPI payments. Google Pay has very fast and smooth UPI payments. It has a clean payment screen. It has strong fraud warnings. In case of Phone Pe, reliable UPI payments work on almost all QR codes and there are slightly more options on the payment screen. Paytm supports UPI and it is sometimes slower than Google Pay and Phone Pe during busy times. All three use UPI so money always moves through your bank. [...] Choose Google Pay if you want a simple design, fast UPI payments, strong safety and a beginner friendly app. Choose Phone Pe if you want one app for many services. Payments plus insurance, bills and investments. Choose Paytm if you want wallet payments, metro, FASTag and travel services and strong offline usage. The summary is Google Pay is best for simple and safe payments. Phone Pe is best for all-in-one services and Paytm is best for wallet and offline payments.",
+          "score": 0.74372685,
+          "retrievedAt": "2026-12-19T05:21:44.961Z",
+          "hash": "589bc3b063ec60ae",
+          "type": "video"
+        },
+        {
+          "title": "Top UPI Payment Apps in India 2026 - Google Pay, PhonePe & More",
+          "url": "https://www.fibe.in/blogs/top-online-upi-payment-apps-in-india",
+          "content": "# Top UPI Payment Apps in India: Compare Features, Limits & Cashback\n## Top 11 UPI Payment Apps in India: Features and Use Cases\n### 2. PhonePe – India’s Most Popular UPI App\nSuppose you use UPI for groceries, fuel and mobile recharge, and you also pay an insurance premium each year. PhonePe lists all of these services in one app.\n\n### 3. Google Pay – Fast, Simple, and Rewarding\n\nGoogle Pay pays straight from your bank account using UPI, with no wallet to reload. Google says it works with all banks that support BHIM UPI.\n\nBest for: simple payments, bills and recharges\n- Payments from your linked bank account\n<!--THE END--> [...] Google Pay suits you if you want an app focused on payments. Check the terms of each reward, because rewards depend on eligible use.\n\nSuppose you split a dinner bill with friends, pay a broadband bill and send money to a family member in one evening. Google Pay handles all three from your linked bank account.\n\n### 4. Paytm UPI – All-in-One Payments and Wallet\n\nPaytm offers UPI payments alongside recharges, bill payments and travel bookings in one app.\n\nBest for: recharges, bills and bookings [...] \n- UPI payments in stores or online, and Paytm QR for merchants\n<!--THE END-->\n- Mobile, DTH, data card and FASTag recharges\n<!--THE END-->\n- Electricity, landline, water and phone bill payments\n<!--THE END-->\n- Flight, bus",
+          "score": 0.71582144,
+          "retrievedAt": "2026-12-19T05:21:44.961Z",
+          "hash": "2d92567376feb243",
+          "type": "other"
+        },
+        {
+          "title": "Medium",
+          "url": "https://medium.com/@Qic-App/phonepe-vs-paytm-vs-google-pay-vs-groww-best-fintech-app-in-india-2026-df33a2ae9d38",
+          "content": "# PhonePe vs Paytm vs Google Pay vs Groww: Best Fintech App in India 2026\n## Paytm: More Than Just UPI\n### Best for:\nPaytm may make more sense for someone who wants payments alongside several other services rather than an app focused mainly on simple UPI transfers.\n\n## Google Pay: Simple and Focused UPI Payments\n\nGoogle Pay has become one of India’s major UPI apps and is often chosen by people who want a straightforward payment experience. [...] \n## Which App Is Best for UPI Payments?\n### PhonePe\nA strong option if you want a wide range of payment features in one place.\n\n### Google Pay\n\nA good fit if you prefer a focused and relatively straightforward UPI experience.\n\n### Paytm\n\nWorth considering if you want payments alongside additional everyday services.\n\n## Which Is Better for Investing?\n\nHere the comparison changes significantly.\n\nGroww is designed around investing, whereas PhonePe, Paytm, and Google Pay are better known for payments.",
+          "score": 0.7055822,
+          "retrievedAt": "2026-12-19T05:21:44.961Z",
+          "hash": "24ccd8e1bdbbdcd6",
+          "type": "blog"
+        },
+        {
+          "title": "UPI Payments for WooCommerce – GPay, PhonePe, Paytm & QR Code – WordPress 外掛 | WordPress.org 台灣繁體中文",
+          "url": "https://tw.wordpress.org/plugins/lbc-upi-payments-for-woocommerce",
+          "content": "# UPI Payments for WooCommerce – GPay, PhonePe, Paytm & QR Code\n## 外掛說明\nFeatures:\n* ✅ Direct App Shortcuts: One-click buttons to open Google Pay, PhonePe, Paytm, or BHIM directly on mobile devices.\n* ✅ Automatic Currency Validation: Gateway intelligently hides itself if the store currency is not Indian Rupees (INR), preventing financial discrepancies.\n* ✅ Anti-Spam & Security: Built-in protection against duplicate UTR submissions and IDOR (Insecure Direct Object Reference) to keep order data safe.",
+          "score": 0.6888872,
+          "retrievedAt": "2026-12-19T05:21:44.961Z",
+          "hash": "394b9713d307df4e",
+          "type": "other"
+        },
+        {
+          "title": "What Global Businesses Should Look for in an Indian Payment Gateway - PayU Blog",
+          "url": "https://payu.in/blog/indian-payment-gateway-for-global-businesses",
+          "content": "# Conclusion\nThe provider needs to support UPI and other local rails, satisfy RBI’s security and settlement rules, and scale without drama as volumes grow. Payment localization India, real compliance, and a checkout that doesn’t seem familiar decide whether visitors become paying customers. Get the Indian payment gateway right, pair it with payment solutions in India built for this market, and most of the friction disappears.",
+          "score": 0.7320175,
+          "retrievedAt": "2026-12-19T05:21:46.258Z",
+          "hash": "b0c3b0b7a22552f0",
+          "type": "blog"
+        },
+        {
+          "title": "UPI Gateway — How It Works & What to Know | HitPay - HitPay Blog",
+          "url": "https://hitpayapp.com/blog/upi-gateway",
+          "content": "# UPI Gateway: How It Works and What Businesses Need to Know (2026)\n## Why Accepting UPI Gateway Payments Matters in Southeast Asia\n### UPI Gateway Payments Reduce Friction at Checkout\nInternational card payments from Indian-issued cards frequently encounter foreign transaction blocks, currency confusion, or declined authorisations. UPI eliminates these friction points entirely. The customer pays in Indian rupees from their home bank account. The gateway handles everything else. For retail, F&B, hospitality, and services businesses in Southeast Asia, this translates directly to fewer abandoned transactions and improved customer satisfaction.",
+          "score": 0.70740473,
+          "retrievedAt": "2026-12-19T05:21:46.258Z",
+          "hash": "46045779fcb3c3ba",
+          "type": "blog"
+        },
+        {
+          "title": "Five ways a payment gateway in India improves customer checkout - Talented Ladies Club",
+          "url": "https://www.talentedladiesclub.com/articles/five-ways-a-payment-gateway-in-india-improves-customer-checkout",
+          "content": "# Five ways a payment gateway in India improves customer checkout\n## Local payment modes boost acceptance\nStatistics show that acceptance rates jump significantly when customers are offered their preferred payment mode at checkout.\n\nBy integrating with various wallets, Immediate Payment Service (IMPS) and UPI channels, a payment gateway in India broadens a business’s reach and reduces friction. Customers can complete purchases with familiar methods without toggling between apps or entering repetitive card details. The result is a smoother user experience that respects local payment behaviour.",
+          "score": 0.682891,
+          "retrievedAt": "2026-12-19T05:21:46.258Z",
+          "hash": "67a8ca243b40f9e4",
+          "type": "other"
+        },
+        {
+          "title": "UPI and the Future of Frictionless Checkout for Indian E-Commerce | Unity Software Solution",
+          "url": "https://unitysoftwaresolution.com/blog/ecommerce-payments-upi-checkout",
+          "content": "# UPI and the Future of Frictionless Checkout for Indian E-Commerce\n## What “Frictionless Checkout” Means in Practice\nCollect intent early. The drop-off between cart and completed payment is highest when a user is surprised by the payment step. Displaying available payment methods, including UPI options, earlier in the flow reduces abandonment.\n\nSupport multiple UPI entry points. Some users prefer typing a UPI ID. Others prefer scanning a QR code. Mobile shoppers on apps they trust will use collect requests via their UPI app. A well-built checkout handles all of these without forcing users down a single path. [...] Reduce redirect round-trips. Every redirect, away from your checkout and back, is a drop-off risk. Payment gateway integrations that keep the UPI flow within the same window or use deep-linking to open the user’s preferred UPI app directly perform better than solutions that open external browser tabs. [...] \n## Beyond UPI: The Broader Checkout Picture\nThe practical goal is a checkout that presents each user with the method they’re most likely to use, pre-selected, with minimal steps between intent and confirmation.\n\nUnity Software Solution builds and audits checkout flows for e-commerce clients, integrating with Indian payment gateways to reduce drop-off and ensure all major payment methods, including the full UPI feature set, are implemented correctly.",
+          "score": 0.679923,
+          "retrievedAt": "2026-12-19T05:21:46.258Z",
+          "hash": "03641ad6c0beb1ed",
+          "type": "blog"
+        },
+        {
+          "title": "Signs You Found a Good Payment Gateway",
+          "url": "https://swiftnis.com/signs-good-payment-gateway-indian-business",
+          "content": "# 5 Signs you’ve found a good payment gateway for your Indian business\nA well-designed system also remembers user preferences such as saved payment methods or frequently used UPI apps. This reduces friction in future transactions. \n\nWhen the mobile experience is optimised, the checkout process becomes invisible in the best way possible. The customer focuses on the product, not the payment journey.\n1. Financial transparency and control",
+          "score": 0.6758716,
+          "retrievedAt": "2026-12-19T05:21:46.258Z",
+          "hash": "101769cd5a5f7727",
+          "type": "other"
+        },
+        {
+          "title": "UPI Collect Deprecation | Cashfree",
+          "url": "https://www.cashfree.com/docs/payments/manage/payment-methods/upi-collect?search=upi+",
+          "content": "# What’s changing\nNPCI has mandated the following changes for UPI P2M transactions:\n- UPI Collect flow phase-out: UPI Collect for P2M transactions must be discontinued.\n- Migration to secure flows: Merchants must prioritise UPI Intent (mobile) and UPI QR (desktop) as primary payment methods.\n- Device-specific enforcement: Different rules apply based on customer device type. [...] \n# Device-specific UPI rules\nThe following table shows NPCI’s mandated UPI flows by device type:\n\n### Required actions by integration type\n\n### Non-seamless merchants (Hosted Checkout)\n\nNon-seamless merchants (Hosted Checkout)\n\nApplies to: Mobile web and native SDK integrations using standard\n\nHosted Checkout\n\nAction required: No action needed [...] \n# Seamless merchants (Custom checkout or API-based integration)\n#### Pass client environment details\n\nCashfree requires visibility into the customer’s device to enforce NPCI rules. You must pass the following headers in your\n\nOrder Pay APIand\n\nGet Eligible Payment Methodsrequest:\n\nHeader values:\n\nMerchant type and rendering type details:\n\n### Timeline and compliance\n\n28 February 2026. Use UPI Intent on mobile and UPI QR on desktop.\n\n### Product-level exemptions\n\nThe following transaction categories are exempted from UPI Collect sunset:",
+          "score": 0.6099308,
+          "retrievedAt": "2026-12-19T05:21:47.654Z",
+          "hash": "f2417f0742ab21b9",
+          "type": "other"
+        },
+        {
+          "title": "UPI Intent vs Collect: Which One Actually Works Better in 2026?",
+          "url": "https://razorpay.com/blog/upi-intent-vs-collect-success-rates",
+          "content": "# UPI Intent vs Collect: Which Flow Actually Works Better in 2026?\nThe stakes have gotten even higher in 2026. NPCI’s latest guidelines, effective February 2026, are actively pushing the industry toward Intent by restricting manual VPA entry on mobile devices. This regulatory shift makes the UPI intent vs collect decision not just a UX preference, but a compliance imperative. [...] \n## Key takeaways\n- Effective February 2026, NPCI guidelines restrict manual VPA entry for mobile transactions, making Intent compliance mandatory for mobile apps.\n- Merchants should use smart routing to dynamically serve Intent on mobile and QR or Collect on desktop, maximizing conversion across every device.\n- Security features like Signed Intent prevent deep-link tampering, an advanced advantage unique to the Intent flow. [...] \n## Understanding the UPI Collect Flow (The “Pull” Method)\n### The 2026 Compliance Update: Is Collect Being Deprecated?\nHowever, the practical implication is clear: for Android mobile apps and most mobile web checkouts, Intent becomes the de facto standard under the NPCI guidelines 2026. Merchants still relying exclusively on manual VPA Collect for mobile payments face both compliance risk and measurably lower conversion rates.",
+          "score": 0.6090592,
+          "retrievedAt": "2026-12-19T05:21:47.654Z",
+          "hash": "79cdb4f73b9caed6",
+          "type": "blog"
+        },
+        {
+          "title": "UPI AutoPay Rules and Limits | Cashfree",
+          "url": "https://www.cashfree.com/docs/payments/subscription/upi-autopay",
+          "content": "# PIN-free debit limits\nThe National Payments Corporation of India (NPCI) limits how much Cashfree can debit before the customer must approve the debit with their UPI PIN. NPCI calls this approval Additional Factor of Authentication (AFA). Most categories have a limit of ₹15,000 per debit. A few categories, such as credit card bills, insurance premiums, and mutual funds, have a limit of ₹1,00,000. For a debit over the limit, the customer enters their UPI PIN. For the limit that applies to your category, see",
+          "score": 0.593786,
+          "retrievedAt": "2026-12-19T05:21:47.654Z",
+          "hash": "7c2f87e1e98acbb2",
+          "type": "other"
+        },
+        {
+          "title": "S2S & Headless Payment Gateway Integration in India",
+          "url": "https://razorpay.com/blog/s2s-headless-payment-gateway-integration-india",
+          "content": "# Server-to-Server and Headless Payment Gateway Integration in India: APIs, OTP and Security\n## What Changes for Cards, UPI, Netbanking and Wallet Payments?\n| Payment method | Merchant-controlled part | Customer action or handoff | What to confirm |\n|---|---|---|---|\n| Cards | Payment interface and approved API initiation | Returned authentication flow, including supported OTP or redirect actions | Card-data path, PCI evidence, account access and issuer/flow eligibility |\n| UPI Intent | Merchant UI and supported initiation request | Customer opens a UPI app and authorises payment | Device and channel compatibility, plus the actual returned",
+          "score": 0.5480688,
+          "retrievedAt": "2026-12-19T05:21:47.654Z",
+          "hash": "8f81d1857bc1cf27",
+          "type": "blog"
+        },
+        {
+          "title": "UPI Intent - Razorpay",
+          "url": "https://razorpay.com/docs/payments/payment-gateway/s2s-integration/accept-payments-json-v2/upi-intent",
+          "content": "# What Intent Is\nIn the intent flow, the customer chooses from the list of UPI apps installed on their device and is redirected to complete authentication. Once authentication is done, they come back to your application to see the order status. You do not collect a UPI ID from the customer. Setting `upi.flow` to `intent` on the payment needs no additional parameters. [...] \n# Understanding an Intent URL\nThe format is set by NPCI’s UPI linking specification. One-time payments use `upi://pay`. Autopay mandates use `upi://mandate`, which adds the fields a standing instruction needs. The URL carries the full terms of the payment in its query string. The UPI app reads those values and renders the payment screen from them, without fetching anything else. Below is a Razorpay one-time intent URL, wrapped across lines for readability.\n\nIntent URL [...] \n## Per-Transaction Limits by Category\nThe `mc` in the intent URL decides the ceiling on a single UPI payment. The standard per-transaction limit is ₹1,00,000. NPCI allows a higher limit, up to ₹5,00,000, for specific categories such as capital markets, insurance, travel, collections and credit card bill payments. Know more about the\n\nUPI transaction limitsfor each category, the 24-hour cumulative limits and the conditions that apply.",
+          "score": 0.5476455,
+          "retrievedAt": "2026-12-19T05:21:47.654Z",
+          "hash": "75cabcf903e6ff57",
+          "type": "company"
+        },
+        {
+          "title": "UPI Lite adoption remains low despite advantages, potential, ETBFSI",
+          "url": "https://bfsi.economictimes.indiatimes.com/news/fintech/upi-lite-adoption-remains-low-despite-advantages-potential/100602118",
+          "content": "# UPI Lite adoption remains low despite advantages, potential\nThe Reserve Bank of India (RBI) launched UPI Lite, a platform facilitating real-time, low-value transactions up to Rs 200, in September of last year. However, several months on, despite the potential advantages for both banks and customers, the adoption of UPI Lite has been slow. At present, UPI Lite transactions account for only 2-3% of the total UPI transactions. [...] Advt\n\nHowever, UPI's rapid growth also highlighted some of its shortcomings. Since UPI transactions happen directly from an account, they hit a bank's core banking solution (CBS) software, which is not designed to process such a massive volume of transactions. Some of these CBS platforms are based on technology and software developed in the 1990s and are not designed to handle such a load. This resulted in a large number of transaction failures in 2020 and 2021. [...] Following this, NPCI and RBI mandated that banks invest in servers and CBS to manage the high volumes.  \n  \nWhy UPI Lite?  \n  \nTo alleviate this burden on the banking system, the NPCI designed UPI Lite, which was launched by the RBI in September 2022. UPI Lite is a virtual on-device wallet within the same UPI account, designed for transactions below INR200. The system does not require a UPI PIN, making transactions faster and smoother, with lower chances of failure.",
+          "score": 0.79518133,
+          "retrievedAt": "2026-12-19T05:21:48.897Z",
+          "hash": "f49cfbbcc7e1773b",
+          "type": "news"
+        },
+        {
+          "title": "How UPILite is Transforming Offline UPI Transactions Across India",
+          "url": "https://www.frugaltesting.com/blog/how-upilite-is-transforming-offline-upi-transactions-across-india",
+          "content": "# Challenges and future scope of UPILite in digital payments\nChallenges of UPI Lite in Digital Payments:\n\nUPI Lite, despite its simplicity and offline utility, faces several challenges that impact large-scale adoption and user trust. These hurdles are primarily linked to ecosystem limitations and feature constraints.\n\nUPI Lite Challenges and Targeted Solutions for Better Adoption [...] \n- Restrictive daily and transaction limits: With a low daily limit and a capped maximum limit for each single transaction, UPI Lite struggles to replace debit cards or regular online payments for many users.\n- Limited compatibility with apps: UPI Lite works only with selected UPI-enabled apps, like the BHIM App, reducing its reach compared to other digital payment solutions. [...] \n- Offline sync delays: While it supports instant payments, transactions conducted without the internet may not reflect immediately in bank accounts, leading to confusion and reduced transparency.\n- Digital divide and user awareness: In regions with weak infrastructure, the digital divide affects adoption. Many users are still unfamiliar with mobile wallets and require support to adopt cashless payment tools confidently.",
+          "score": 0.7595823,
+          "retrievedAt": "2026-12-19T05:21:48.897Z",
+          "hash": "8465bd22d14cce5d",
+          "type": "blog"
+        },
+        {
+          "title": "Has UPI Lite solved for small-value transactions in India?",
+          "url": "https://d91labs.substack.com/p/has-upi-lite-solved-for-small-value",
+          "content": "As the tourists leave, Anil tells Pawan that this is a frequent occurrence and that he prefers he can just receive the payment in cash to avoid inconvenience all around.\n\n### How big a deal is this really?\n\nWhile UPI transactions are becoming ubiquitous and have reached over 19000 pin codes across India2, several infrastructural bottlenecks persist for end users. This becomes even more prominent in rural and remote geographies with less reliable network connectivity3. [...] The inability of some banks in rural areas to handle demand spikes is a key reason for UPI transaction failures.\n\nThere are two kinds of failures that occur during a UPI payment — technical decline and business decline. While technical declines are caused due to issues with the bank or NPCI systems, business declines (BD) are caused due to reasons pertaining to the customer, such as incorrect pin entry or transactions beyond permissible limits. [...] This means that 1 out of every 6th or 7th UPI transaction was a failure because of system issues. Interestingly, the same banks also figure high in terms of business declines owing largely to incorrect pin entry and overshooting transaction limits which may be indicative of the high-frequency, lower-value nature of transactions that are common among the bank’s customers. The situation is still worse for smaller banks in the UPI ecosystem.",
+          "score": 0.7558173,
+          "retrievedAt": "2026-12-19T05:21:48.897Z",
+          "hash": "19e2a9502af8886d",
+          "type": "blog"
+        },
+        {
+          "title": "UPI Lite: Filling the Gaps in UPI (#61) - by Prince Jain",
+          "url": "https://uniteconomics.substack.com/p/upi-lite-filling-the-gaps-in-upi",
+          "content": "The majority of the failures were accounted by Business Declines (BD, 6.07%), i.e. “due to a customer entering an invalid pin, incorrect beneficiary account etc., or due to other business reasons such as exceeding per transaction limit, exceeding permitted count of transactions per day, exceeding amount limit for the day etc”. The business declines are risk measures that are placed to ensure proper user authentication, and to limit misuse. [...] Take these away, and the Technical Declines (TD), i.e. “due to unavailability of systems and network issues on bank or NPCI side”, still accounted for 2.07% of failures in absolute terms. To give more weight to the number, the percentage converts to &gt;174Mn transactions that were termed as Technical Declines in Feb, or &gt;6Mn on an average day. [...] Within the first three months of its launch, UPI Lite had seen only 0.66Mn transactions. This low adoption was largely due to the absence of the functionality on the popular UPI apps, and a low push for adoption of the same by the leading issuers, apps, or regulatory bodies.",
+          "score": 0.7296161,
+          "retrievedAt": "2026-12-19T05:21:48.897Z",
+          "hash": "57f36d9df2403401",
+          "type": "blog"
+        },
+        {
+          "title": "<strong>UPI Lite adoption rate to rise gradually: Axis Bank’s Moghe</strong> - Banking & Finance News | The Financial Express",
+          "url": "https://www.financialexpress.com/business/banking-finance-upi-lite-adoption-rate-to-rise-gradually-axis-banks-moghe-3018119",
+          "content": "# UPI Lite adoption rate to rise gradually: Axis Bank’s Moghe\n## RuPay Credit Cards to be linked with UPI soon\n“The idea, therefore, is that technical decline rate will be much better in UPI Lite transactions,” the official said. Failure of UPI payments in India are of two types, technical decline and business decline. Technical decline occurs due to failure in banks’ systems or NPCI servers, whereas business decline occur due to user mistakes, like entering a wrong pin.",
+          "score": 0.69884354,
+          "retrievedAt": "2026-12-19T05:21:48.897Z",
+          "hash": "71f10c35fac595be",
+          "type": "news"
+        },
+        {
+          "title": "No more UPI PIN? Pay up to ₹5,000 using fingerprint or Face ID with biometric UPI payments - BusinessToday",
+          "url": "https://www.businesstoday.in/amp/personal-finance/banking/story/no-more-upi-pin-pay-up-to-rs5000-using-fingerprint-or-face-id-with-biometric-upi-payments-528216-2026-04-30",
+          "content": "# No more UPI PIN? Pay up to ₹5,000 using fingerprint or Face ID with biometric UPI payments\nBiometric UPI authentication replaces the need to enter a UPI PIN for small-value transactions. Instead, users can authorise payments using device-level verification such as fingerprint scans or facial recognition.\n\nHowever, in line with regulatory norms, this facility is limited to transactions up to ₹5,000. For higher amounts, PIN-based authentication continues to remain mandatory.\n\nICICI Bank’s implementation [...] Users also have full control — they can enable or disable biometric authentication for specific accounts and switch back to PIN-based approval whenever needed.\n\nMUST READ: RBI’s mandatory 2FA rule kicks in: What changes for your digital payments now\n\nPhonePe and CRED [...] MUST READ: RBI phases out SMS OTP: What the new digital payment rules mean for you\n\nSecurity and limitations\n\nWhile biometrics improve convenience, they are not without constraints. Authentication depends on device hardware and environmental conditions. Recognising this, all platforms retain the PIN as a fallback mechanism and for higher-value transactions, ensuring layered security.",
+          "score": 0.6276089,
+          "retrievedAt": "2026-12-19T05:21:49.779Z",
+          "hash": "6128a91379810d46",
+          "type": "news"
+        },
+        {
+          "title": "UPI biometric payments: how they work, RBI rules and risks",
+          "url": "https://ecorpit.com/upi-biometric-authentication-security-rbi-rules",
+          "content": "Summary. Eligible UPI users can now approve a payment with their phone's fingerprint or face check instead of typing a UPI PIN. NPCI introduced this on-device biometric option on 7 October 2025 as an optional alternative to the PIN, at first for payments up to ₹5,000. The limit is reported to have risen to ₹10,000 from 7 August 2026, and Google Pay's help page now shows that figure. Your biometric is checked on the phone. [...] The real risks are ordinary ones: someone else's fingerprint enrolled on your phone, a compromised device, and being tricked into approving a payment.\n\nAbout this article. This is for UPI users, payment-app developers and product teams who want to know what this feature does and does not do. [...] \n# Getting the terms right\nSeveral different technologies get described as biometric or token payments.\n| Term | What it means | Same as UPI biometric payment? |\n|---|---|---|\n| UPI Lite | Low-value payments outside the normal UPI PIN flow, under its own rules | No |\n| Aadhaar face authentication | UIDAI-based check used to set or reset a UPI PIN | No, it does not use your phone's face unlock |",
+          "score": 0.6132945,
+          "retrievedAt": "2026-12-19T05:21:49.779Z",
+          "hash": "f68fc2700a5faae0",
+          "type": "other"
+        },
+        {
+          "title": "UPI New Rule 2026: अब डिजिटल पेमेंट नहीं होगा आसान, बदले नियम, केवल पिन से नहीं चलेगा काम",
+          "url": "https://devbhoomidarshan17.com/upi-new-rule-2026-two-factor-authentication-2fa-mandatory-for-digital-payments-phone-pay-paytm-gpay-rbi-tightens-security",
+          "content": "# UPI New Rule 2026: अब डिजिटल पेमेंट नहीं रहा आसान, बदले नियम, केवल पिन से नहीं चलेगा काम\n### Technology टेक/गैजेट\n\n1 min read [...] UPI New Rule 2026: Two-Factor Authentication 2FA Mandatory for Digital Payments phone pay Paytm gpay, RBI Tightens Security: देश में तेजी से बढ़ते डिजिटल लेनदेन के बीच बीते एक अप्रेल से अब सुरक्षा को लेकर बड़ा बदलाव लागू हो गया है। भारतीय रिज़र्व बैंक ने ऑनलाइन भुगतान को अधिक सुरक्षित बनाने के लिए यूपीआई समेत सभी डिजिटल ट्रांजेक्शन पर दो-स्तरीय सत्यापन अनिवार्य कर दिया है। यह नया नियम लागू होते ही करोड़ों यूजर्स की भुगतान प्रक्रिया में बदलाव देखने को मिलेगा। [...] \n## डिजिटल फ्रॉड पर लगेगा ब्रेक\nहाल के समय में ऑनलाइन धोखाधड़ी के मामलों में तेजी आई है। इसी को देखते हुए यह कदम उठाया गया है। आरबीआई का मानना है कि दो-स्तरीय सुरक्षा से फर्जी ट्रांजेक्शन पर काफी हद तक रोक लगाई जा सकेगी और यूजर्स का भरोसा भी मजबूत होगा।\n\n### स्क्रीनशॉट और स्क्रीन रिकॉर्डिंग पर भी रोक\n\nनए प्रावधानों के तहत कई बैंकिंग ऐप्स में स्क्रीनशॉट लेने और स्क्रीन रिकॉर्डिंग की सुविधा सीमित या बंद की जा रही है। इसका उद्देश्य यह है कि संवेदनशील जानकारी किसी भी तरह लीक न हो सके।",
+          "score": 0.6058573,
+          "retrievedAt": "2026-12-19T05:21:49.779Z",
+          "hash": "ab9976c8ce2a67c6",
+          "type": "other"
+        },
+        {
+          "title": "UPI Security: How to Protect Your Digital Payments in 2026",
+          "url": "https://jupiter.money/blog/upi-security-protect-digital-payments-2026",
+          "content": "# UPI Security: How to Protect Your Digital Payments in 2026\n## What Security Rules Does the RBI Enforce?\n| Security Rule | Details |\n|---|---|\n| Transaction Alerts | Your bank must send real-time SMS/push notification alerts for every UPI transaction, successful or failed. |\n| UPI Lite | For transactions under ₹200 (or up to ₹2,000 per day), RBI allows “tap-to-pay” without PIN to reduce friction—but with strict per-transaction and daily caps. |",
+          "score": 0.60077405,
+          "retrievedAt": "2026-12-19T05:21:49.779Z",
+          "hash": "bab5e2303c0153f5",
+          "type": "blog"
+        },
+        {
+          "title": "Transactions Without Pin On UPI Lite: Decoding Its Pros and Cons",
+          "url": "https://www.thecore.in/top-stories/transactions-without-pin-on-upi-lite-decoding-its-pros-and-cons",
+          "content": "# What Are The Potential Risks?\nIn terms of value, banks reported frauds primarily (Rs 28,792 crore) in the advances category in the previous fiscal. The total amount of fraud in the digital payment category stood at Rs 276 crore in FY23.\n\nAt a time when such frauds are on the rise, transactions without a pin offer convenience but come with the trade-off of reduced security. While they streamline the payment process, the absence of a PIN increases vulnerability to unauthorised access and fraud. [...] The number of digital frauds in banking has increased by more than 2.5 times between 2021 and 2023, revealed the data of the RBI Annual Report.\n\n“One of the major drawbacks of the UPI lite is that the wallet gets synced to the device and if the device gets lost, then the amount can’t be recovered, even if you log in using a different phone. And with no pin needed for transactions, one who has stolen the phone can use the amount too. [...] According to cyber security experts, transactions on credit cards without pins can’t be compared with this UPI feature. “If users can prove that they were not present when the transactions happened and the card was not with them, then banks are bound to refund them the amount. But no such provisions are there for UPI,” said Bhatia.",
+          "score": 0.5690146,
+          "retrievedAt": "2026-12-19T05:21:49.779Z",
+          "hash": "f5e3c6a1702beb05",
+          "type": "other"
+        },
+        {
+          "title": "UPI Lite Google Pay: Now make UPI payments on Google Pay without entering pin; how to activate UPI LITE, ETGovernment",
+          "url": "https://government.economictimes.indiatimes.com/news/digital-india/now-make-upi-payments-on-google-pay-without-entering-pin-how-to-activate-upi-lite/101730244",
+          "content": "National Payments Corporation of India(NPCI). The UPI LITE account is linked to the user's bank account but does not rely real-time on the issuing bank's core banking system, Google Pay said in a statement. This account can be loaded with up to Rs 2,000 twice a day and allows users to do instant UPI transactions up to Rs 200.\"Unique offerings and use cases are core to driving further adoption of [...] day limit being Rs 4,000.\"Subject to UPI Lite balance and for transaction values less than equal to Rs 200, the UPI LITE account will be selected by default,\" the company said.To complete the transaction, users need to tap on \"Pay PIN-Free\".The UPI LITE feature was launched by the Reserve bank of India in September 2022 to ease the UPI transaction process and is enabled by National Payments Corporation of India (NPCI). [...] \n- Go to your profile page and tap on activate UPI LITE\n- On completion of the linking process, you will be able to add funds up to Rs 2000 to their UPI LITE account, with the maximum per day limit being Rs 4000.\n- Subject to UPI Lite balance and for transaction values less than equal to Rs 200, the UPI LITE account will be selected by default.\n- To complete the transaction, you need to tap on “Pay PIN-Free”",
+          "score": 0.77696157,
+          "retrievedAt": "2026-12-19T05:21:50.661Z",
+          "hash": "5251c0cab5668e58",
+          "type": "news"
+        },
+        {
+          "title": "Google Pay rolls out UPI LITE feature for faster, low-value transactions | Company News - Business Standard",
+          "url": "https://www.business-standard.com/companies/news/google-pay-rolls-out-upi-lite-feature-for-faster-low-value-transactions-123071300696_1.html",
+          "content": "# Google Pay rolls out UPI LITE feature for faster, low-value transactions\n## Users can download the Google Pay app from the Play Store or App Store\nUsers can use the 'Pay PIN-Free' option to complete the transaction without the need to enter the UPI pin. However, users must enter the UPI PIN while setting up the UPI LITE account, according to the National Payments Corporation of India (NPCI) website. \n\n \n\nUPI LITE promises higher success rates for users even during peak transaction hours as this account is linked to the user's bank account but does not rely in real-time on the issuing bank's core banking system.",
+          "score": 0.7527403,
+          "retrievedAt": "2026-12-19T05:21:50.661Z",
+          "hash": "3d93a8f094c0d69d",
+          "type": "news"
+        },
+        {
+          "title": "Google Pay rolling out PIN-free payments through UPI LITE",
+          "url": "https://madhyamamonline.com/amp/business/google-pay-rolling-out-pin-free-payments-through-upi-lite-1181138",
+          "content": "date\\_range\n\ndate\\_range\n\n# Google Pay rolling out PIN-free payments through UPI LITE\n\nNew Delhi: Google Pay, Google's payment app on Thursday announced the introduction of UPI LITE on its platform to ease small digital transactions.\n\nThe new feature allows small transactions without the need for entering UPI PIN.\n\nUPI LITE, designed by the National Payments Corporation of India (NPCI), allows users to load up to Rs 4,000 in a day for instant transactions limited to Rs 200 in one go. [...] To activate the feature on the Google Pay app, users can simply go to their profile page and tap on the UPI LITE activation button.\n\nAccording to the company, UPI LITE accounts are linked to user's bank accounts but do not rely real-time on the issuing bank's core banking system, resulting in higher payment success rates even during peak transaction hours, and a less cluttered bank passbook.",
+          "score": 0.7512834,
+          "retrievedAt": "2026-12-19T05:21:50.661Z",
+          "hash": "64a43213a2501ff7",
+          "type": "other"
+        },
+        {
+          "title": "PhonePe goes live with UPI LITE to enable low-value transactions | Company News - Business Standard",
+          "url": "https://www.business-standard.com/companies/news/phonepe-goes-live-with-upi-lite-to-enable-low-value-transactions-123050300636_1.html",
+          "content": "# PhonePe goes live with UPI LITE to enable low-value transactions\n## Feature enables faster, seamless transactions for low-value amounts of Rs 200 or less\nThe feature can be used with a single tap in UPI LITE accounts without entering a PIN, a passkey. The transaction is processed directly by debiting the on-device UPI LITE balance without involving the customers’ banks’ (remitter bank) core banking systems in real-time. This makes transactions more seamless and even faster than regular UPI transactions while also increasing the success probability of the transaction.",
+          "score": 0.78530854,
+          "retrievedAt": "2026-12-19T05:21:51.720Z",
+          "hash": "ac3ec8a15281aebb",
+          "type": "news"
+        },
+        {
+          "title": "PhonePe goes live with UPI LITE, ETBFSI",
+          "url": "https://bfsi.economictimes.indiatimes.com/news/fintech/phonepe-goes-live-with-upi-lite/99965887",
+          "content": "# PhonePe goes live with UPI LITE\nPhonePe, on Wednesday announced that it has gone live with the UPI LITE feature on its app. The feature allows users to initiate low-value payments under Rs. 200, with a single tap from their UPI LITE account without entering a PIN.   \n  \nThe transaction is processed directly by debiting the on-device UPI LITE balance without involving the customers’ banks’ (remitter bank) core banking systems in real-time.",
+          "score": 0.78249633,
+          "retrievedAt": "2026-12-19T05:21:51.720Z",
+          "hash": "f365263a5d311d39",
+          "type": "news"
+        },
+        {
+          "title": "PhonePe goes live with UPI LITE",
+          "url": "https://www.phonepe.com/press/phonepe-goes-live-with-upi-lite",
+          "content": "May 2, 2023\n\nEnables faster, seamless transactions for low value amounts of Rs. 200 or less in a secure manner\n\nBengaluru, May 2nd, 2023: PhonePe, today announced that it has gone live with the UPI LITE feature on its app. The feature allows users to initiate low-value payments under Rs. 200, with a single tap from their UPI LITE account without entering a PIN.",
+          "score": 0.77081,
+          "retrievedAt": "2026-12-19T05:21:51.720Z",
+          "hash": "47cfdf16abbaa663",
+          "type": "company"
+        },
+        {
+          "title": "Enjoy Pin-free Payments with Paytm UPI Lite Auto Top-up",
+          "url": "https://paytm.com/blog/bill-payments/upi-autopay/set-forget-enjoying-pin-free-payments-paytm",
+          "content": "# Set It and Forget It: Enjoying Pin-free Payments with Paytm UPI Lite Auto Top-up\n## What Is UPI Lite?\nAccording to NPCI UPI (2026), you can make transactions up to ₹500 per payment, with a total balance limit of ₹2,000 in your Lite account. Without UPI Lite, every small payment would require a UPI PIN, potentially slowing down checkout or encountering network delays for trivial amounts.\n\nYou can access and manage UPI Lite through your preferred payment application that supports the feature. [...] \n## What Are Digital Payments Lite?\n### On-Device Processing for Speed\n* Pin-free payments are possible for transactions up to as per the latest official guidelines as confirmed by NPCI UPI (2026).\n* You can maintain an on-device balance of up to ₹2,000 in your Lite account, according to NPCI UPI (2026).\n* It significantly reduces the load on the core banking system, improving overall network efficiency. [...] \n## Why Choose UPI Lite for Everyday Spending?\n### Convenience for Small Buys\nTo help you understand the distinct advantages, here’s a comparison between UPI Lite and Standard UPI:\n|  |  |  |\n| --- | --- | --- |\n| Feature | UPI Lite | Standard UPI |\n| Transaction Limit | Up to ₹500 per transaction | Up to ₹1 lakh per transaction (According to NPCI UPI, 2026) |\n| PIN Required | No | Yes |\n| Balance | On-device, up to ₹2,000 | Linked directly to your bank account |\n| Network Impact | Lower load on bank systems | Direct bank system interaction |",
+          "score": 0.88700897,
+          "retrievedAt": "2026-12-19T05:21:52.583Z",
+          "hash": "46026ab52aaebffe",
+          "type": "blog"
+        },
+        {
+          "title": "UPI Lite: Instant, PIN-less Payments for Under ₹500",
+          "url": "https://paytm.com/blog/payments/upi/no-pin-magic-upi-lite-paytm",
+          "content": "# The ‘no PIN’ Magic: How UPI Lite on Paytm Makes Payments Instant for Under ₹500\n## What Is UPI Lite?\nIf you don’t load funds into your UPI Lite account, you simply won’t be able to make these instant, PIN-less payments, requiring you to use standard UPI with a PIN for every transaction. This means you’d miss out on the convenience and speed it offers for quick purchases. You can set up and manage UPI Lite directly within your preferred UPI-enabled payment application, often found in the settings or payments section. [...] \n## How Does UPI Lite Work Without a PIN?\n### No Need for a PIN\nFor any transaction up to ₹500, you simply select UPI Lite as your payment option, and payment goes through instantly. You won’t be prompted for your UPI PIN, as the initial loading of funds is already authorised with your PIN. This saves precious seconds and reduces friction. [...] \n### Your Dedicated Balance\nWhen you set up UPI Lite, you transfer money from your bank account to a dedicated balance within your UPI app. According to NPCI (2026), you can add up to ₹2,000 to this balance at any given time for PIN-less payments. This balance is where your PIN-less payments are drawn from.\n\nStep 1: Open your UPI-enabled app and look for the ‘UPI Lite’ option, usually found in the payments or profile section.",
+          "score": 0.8769509,
+          "retrievedAt": "2026-12-19T05:21:52.583Z",
+          "hash": "8235d6734cd98c4f",
+          "type": "blog"
+        },
+        {
+          "title": "Paytm Launches UPI Lite Auto Top-Up for Payments Under ₹500",
+          "url": "https://paytm.com/blog/payments/upi/paytm-upi-lite-auto-top-up",
+          "content": "# Introducing Paytm UPI LITE Auto Top-up for Recurring Daily Payments Under ₹500 with No PIN\n## What is Paytm UPI LITE Auto Top-up?\nUPI LITE Auto Top-up makes small, frequent payments easy. Whether it’s a ₹20 cup of chai or a ₹200 auto ride, you can make PIN-less payments of ₹500 or less per transaction. No more delays or interruptions in your daily routine.\n\nAnd here’s the best part—your Paytm UPI Lite balance is automatically recharged when it falls below a set limit. You set the limit, and we’ll make sure your payments keep going without a hitch. [...] \n\n## Why You’ll Love Auto Top-up\n1.Seamless Daily Payments  \nFrom chai to groceries to transportation, you can make payments effortlessly for all your recurring daily needs.\n2. PIN-Less Convenience  \nForget entering a PIN for every small payment. With Paytm UPI Lite, transactions under ₹500 are processed instantly without needing a PIN, saving you time and making frequent payments effortless.\n3. Automatic Recharge for Continuous Payments [...] \n#### What We’re Saying\n\n“The introduction of automatic top-up in Paytm UPI Lite makes everyday payments faster and more seamless, covering everything from daily chai and food to auto, metro, and bus rides. It helps keep the main bank statement clutter-free, ensuring small, frequent transactions don’t overwhelm it. The Paytm app provides a detailed UPI statement that includes Paytm UPI Lite spends as well, allowing users to track and organize all their payments effectively.”",
+          "score": 0.8623517,
+          "retrievedAt": "2026-12-19T05:21:52.583Z",
+          "hash": "ab90980cb050f521",
+          "type": "blog"
+        },
+        {
+          "title": "UPI Lite Feature: Here's Step-by-Step guide to enable the service on your BHIM app  | Technology News | Zee News",
+          "url": "https://zeenews.india.com/technology/upi-lite-feature-heres-step-by-step-guide-to-enable-the-service-on-your-bhim-app-2523465.html/amp",
+          "content": "# UPI Lite Feature: Here's Step-by-Step guide to enable the service on your BHIM app\nUPI Lite Feature: Here's Step-by-Step guide to enable the service on your BHIM app \n\nJoin\n\nUPI Lite service is an on-device wallet that allows users to do payments of small monetary value without UPI Pin. Users can keep maximum Rs 2000 in the wallet at any given point of time.\n\nNew Delhi: National Payments Corporation of India (NPCI) has recently launched UPI Lite, which is an on-device wallet, to ease the payment through UPI without any need to use UPI Pin again and again. [...] According to the NPCI Data, more than 90% transactions on UPI were less than Rs 200. Hence, NPCI came up with UPI Lite for small monetary value transactions of less than Rs 200 without UPI Pin. UPI Lite is an on-device wallet that allows to pay small monetary value payment upto Rs 200 through UPI without UPI pin. A user can keep the maximum amount of Rs 2000 in the wallet at any given point of time.\n\nALSO READ | Alert Apple users! Company confirms SIM bug affecting iPhone 14 lineup [...] \n## How does it work?\nWhenever you scan a QR code for payment via BHIM app and if the amount is less than Rs 200, you can avail UPI lite. Just type the amount you want to pay after scanning and tab on the confirm. UPI lite won’t ask UPI Pin.\n\nUsers can have the option to choose between simple UPI with UPI Pin or UPI lite.\n\nThey can see the balance of UPI Lite on Bhim app at the top of the interface.",
+          "score": 0.78116375,
+          "retrievedAt": "2026-12-19T05:21:53.460Z",
+          "hash": "b0b5f9d95bd60fa9",
+          "type": "other"
+        },
+        {
+          "title": "BHIM 3.0",
+          "url": "https://www.bhimupi.org.in/bhim3",
+          "content": "# BHIM Features and Offerings:\n* UPI Lite: Load up to ₹2000 on your UPI lite wallet and transact without having to enter pin for transactions value less than ₹500.\n* Link your RuPay Credit Card and transact using Credit Card on UPI: Users can also pay their credit card bills, create EMIs, and settle other credit card bills.",
+          "score": 0.7735587,
+          "retrievedAt": "2026-12-19T05:21:53.460Z",
+          "hash": "e7f24b9ce4f88f4f",
+          "type": "other"
+        },
+        {
+          "title": "How to activate UPI Lite with Auto Top-up on BHIM Payments App? | English #BharatKaApnaPaymentsApp",
+          "url": "https://www.youtube.com/watch?v=RSnknIfJt0s",
+          "content": "# How to activate UPI Lite with Auto Top-up on BHIM Payments App? / English #BharatKaApnaPaymentsApp\n## NPCI BHIM\n### Description\nJust set your preferred top-up amount once, and BHIM Payments App will automatically refill your UPI LITE balance whenever it runs low, keeping your transactions instant, PIN-less, and unstoppable. ⚡\n\n📲 Download the BHIM App now: \n\n#BHIMPaymentsApp #UPILITE #AutoTopUp #BHIMPaymentsApp #DigitalIndia #BharatKaApnaPaymentsApp #FasterPayments",
+          "score": 0.76960015,
+          "retrievedAt": "2026-12-19T05:21:53.460Z",
+          "hash": "7ac4be7d65ed5292",
+          "type": "video"
+        },
+        {
+          "title": "What is UPI Lite? Features, Limits, and How It Works",
+          "url": "https://www.zwitch.io/blog/what-is-upi-lite-features-how-it-works",
+          "content": "# What Is UPI Lite? Features & How It Works?\n## Key Features of UPI Lite\n* PIN-free payments for amounts up to ₹1,000.\n* Wallet balance limit of ₹5,000\n* Cumulative daily spend limit of ₹4,000.\n* Offline mode available via UPI Lite X (using NFC).\n* Auto top-up supported in many apps for seamless reloads.\n* No SMS alerts or separate bank notifications for each transaction.\n* Transfer-out option: You can now move unused Lite balance back to your bank account without disabling the feature. [...] \n## How Does UPI Lite Work?\nStep 2: Add funds to your Lite balanceLoad up to ₹5,000 from your bank account into your Lite wallet. You can spend up to ₹4,000 per day using this balance.\n\nStep 3: Make payments instantlyWhen you scan a merchant’s QR code, your app will offer the option to pay using UPI Lite. Since it’s a local wallet transaction, the money is debited instantly without a UPI PIN.",
+          "score": 0.64623696,
+          "retrievedAt": "2026-12-19T05:21:54.228Z",
+          "hash": "bfe9345e16dc8672",
+          "type": "blog"
+        },
+        {
+          "title": "What is UPI Lite? Features & Benefits",
+          "url": "https://payu.in/blog/what-is-upi-lite",
+          "content": "UPI Lite is a lightweight payment feature that allows you to make instant small-value digital payments without entering your UPI PIN every time.\n\nIn simple terms, UPI Lite offers:\n- No UPI PIN required for payments\n- No additional KYC required\n- Faster payments for small transactions\n- Optional offline mode support\n- A transaction limit of ₹1,000 per payment [...] \n# What Are the Features of UPI Lite?\n## 1. No UPI PIN Required\nOne important clarification though: the no-PIN rule applies only to payments made from your UPI Lite wallet. When you add money (top up) to your UPI Lite wallet from your bank account, you still need to enter your UPI PIN once. After that, all your payments from the wallet are PIN-free until the balance runs out.\n\n### 2. Zero Fees and No KYC Required\n\nUPI Lite has two user-friendly policies that make it accessible to practically everyone: [...] \n# How Does UPI Lite Work?\n## Step 3: Make Payments Without UPI PIN\nThe payment happens instantly, and you’ll get a confirmation notification within the app. One thing to note: this confirmation appears in your UPI app, not as an SMS from your bank, because the transaction doesn’t go through the bank’s server.",
+          "score": 0.63827175,
+          "retrievedAt": "2026-12-19T05:21:54.228Z",
+          "hash": "be077696badd8e78",
+          "type": "blog"
+        },
+        {
+          "title": "UPI Lite | Payments made simpler and instantaneous",
+          "url": "https://www.youtube.com/watch?v=HFdgJVnH-9Y",
+          "content": "# UPI Lite / Payments made simpler and instantaneous\n## Transcript\nwithout the need for a UPI pin let's see how it works download any UPI app enable UPI light by adding funds using your UPI pin add funds from your savings account to to the UPI light wallet These funds will reside in the common library of the UPI app which provides the on-device wallet service now every time you transact you need to do a secure login to the application you can either scan a QR enter a UPI ID or a UPI number or use any existing payment flow on UPI transactions below rupees 200",
+          "score": 0.6278371,
+          "retrievedAt": "2026-12-19T05:21:54.228Z",
+          "hash": "14c8817ec71f4f8c",
+          "type": "video"
+        },
+        {
+          "title": "https://economictimes.indiatimes.com/news/economy/how-upi-lite-can-make-it-faster-and-easier-to-make-small-payments/articleshow/98035931.cms",
+          "url": "https://economictimes.indiatimes.com/news/economy/how-upi-lite-can-make-it-faster-and-easier-to-make-small-payments/articleshow/98035931.cms",
+          "content": "It enables faster real-time transactions with a single click.UPI LITE was launched by the Reserve Bank of India in September 2022 and BHIM app has been allowing these transactions since the end of September last year.\n\nImage 3: UPI LITE\n\nUPI vs UPI LITE\n*   UPI LITE lets you do instant transactions of up to ₹200 or less without using a PIN.\n*   Transactions are made using a wallet and not from a linked bank account.\n*   Transactions are faster and have an improved success rate.",
+          "score": 0.6684475,
+          "retrievedAt": "2026-12-19T05:21:55.415Z",
+          "hash": "370b4d4e8b185177",
+          "type": "news"
+        },
+        {
+          "title": "UPI Lite: Meaning, Limits and How It Differs from UPI 2026",
+          "url": "https://paytm.com/blog/payments/upi/difference-between-upi-and-upi-lite",
+          "content": "- UPI Lite pays small amounts from a preloaded balance in one tap, with no UPI PIN required for each payment.\n- Regular UPI debits your bank account directly and checks your UPI PIN on every transaction.\n- NPCI caps UPI Lite at Rs 1,000 per payment without a UPI PIN and a balance of Rs 5,000, with a Rs 100 minimum load and at most 5 automatic top-ups a day. [...] \n# What Does UPI Lite Mean for Everyday Payments?\nIt also reduces the load on bank servers. Each regular UPI payment pings your bank in real time, but a UPI Lite payment draws from a balance that has already been debited. During peak hours, when UPI traffic is highest, this design helps keep small payments fast and reliable. The trade-off is control. Because there is no PIN prompt, you rely entirely on your phone lock screen and the UPI Lite balance cap to protect you. That is why NPCI keeps the ceiling low. [...] \n# How Does a UPI Lite Payment Work?\n## How Do You Load Money Into UPI Lite?\nTip: Load your UPI Lite balance before you step out for the day. Topping up at home on Wi-Fi is faster than doing it at a shop counter with patchy mobile data.\n\n### How Do You Pay With UPI Lite?\n\nYou scan a UPI QR code or select a payee, enter the amount and tap to confirm. No PIN screen appears. The payment is deducted from your UPI Lite balance instantly, and the merchant receives the money through the normal UPI settlement process.",
+          "score": 0.6548947,
+          "retrievedAt": "2026-12-19T05:21:55.415Z",
+          "hash": "0e0738dc96539a01",
+          "type": "blog"
+        },
+        {
+          "title": "RBI permits automatic replenishment of UPI Lite wallet: Check details | Personal Finance - Business Standard",
+          "url": "https://www.business-standard.com/finance/personal-finance/rbi-permits-automatic-replenishment-of-upi-lite-wallet-check-details-124060700527_1.html",
+          "content": "# RBI permits automatic replenishment of UPI Lite wallet: Check details\n## UPI Lite users can make payments of up to Rs 500 without a PIN\nUPI Lite was introduced by the National Payments Corporation of India (NPCI) in September 2022. It allows users to load up to Rs 2,000 in their wallets and make payments of up to Rs 500 without requiring a PIN.\n\n \n\nHow does auto-replenishment work?\n\nThreshold limit: The customer sets a threshold limit for their UPI Lite wallet balance. [...] \n\n### Also Read\nAuto-replenishment: If the balance falls below this threshold, the UPI Lite wallet automatically replenishes itself by debiting the customer's account and loading the wallet with the set amount.\n\nNo additional authentication: Since the funds remain with the customer, additional authentication or pre-debit notifications are not required for auto-replenishment.\n\nHow will it help users? [...] Automatic replenishment ensures that users do not need to manually top up their UPI Lite wallets, making it easier to manage their offline transactions.\n\nThis feature will be particularly beneficial for users in remote or rural areas where internet connectivity is limited, as they can continue to make transactions.",
+          "score": 0.65367985,
+          "retrievedAt": "2026-12-19T05:21:55.415Z",
+          "hash": "eac1230cf6588223",
+          "type": "news"
+        },
+        {
+          "title": "New UPI rules starting November 1: Google Pay, PhonePe, Amazon Pay and other app users take note, ETBFSI",
+          "url": "https://bfsi.economictimes.indiatimes.com/news/fintech/new-upi-rules-starting-november-1-google-pay-phonepe-amazon-pay-and-other-app-users-take-note/114933100",
+          "content": "# New UPI rules starting November 1: Google Pay, PhonePe, Amazon Pay and other app users take note\nStarting November 1, 2024, NPCI introduces new UPI changes including an auto top-up feature and higher transaction limits for UPI Lite. Transactions up to Rs 1,000 no longer require a PIN, while wallet balance limits increase to Rs 5,000. The auto top-up feature recharges the UPI Lite account automatically, enhancing convenience for small-value payments.\n\nT\n- TOI Tech Desk\n- TIMESOFINDIA.COM [...] \n## What is the auto top-up feature in UPI\nThe auto top-up feature automatically recharges a user's UPI Lite account when the balance falls below a predetermined threshold. Users can set their preferred top-up amount through their UPI app, with a limit of five automatic recharges per day.\n\n\"This will support quick, PIN-less payments below Rs 500,\" said a statement from NPCI, which introduced the auto top-up functionality on August 27, 2024.",
+          "score": 0.7112304,
+          "retrievedAt": "2026-12-19T05:21:56.292Z",
+          "hash": "82f6e3d5d3c36b29",
+          "type": "news"
+        },
+        {
+          "title": "You can now make UPI payments with fingerprint or facial recognition on Amazon Pay",
+          "url": "https://www.91mobiles.com/hub/amazon-pay-upi-payments-fingerprint-face-biometrics-feature",
+          "content": "# You can now make UPI payments with fingerprint or facial recognition on Amazon Pay\nAmazon has now made it easier to make UPI payments by enabling biometric authentication. This feature will let you make UPI payments by scanning your fingerprint or face, instead of entering a PIN.\n\nAmazon announced this feature for its native payment service, Amazon Pay. It’s also the first payment service in India to introduce this feature. You can send money, pay merchants, check your balance, and more by using your fingerprint or facial recognition through Amazon Pay UPI. [...] This feature can be helpful, as it does away with having to enter your UPI PIN every time. It’s also useful in situations where someone might take a peek while entering your UPI PIN. Also, your biometrics are stored on the device, so it’s less vulnerable than a PIN. The latest feature can also help Amazon garner more users in India against the top players like PhonePe, Paytm, and Google Pay.\n\nicon\nicon\nicon\nicon",
+          "score": 0.6238353,
+          "retrievedAt": "2026-12-19T05:21:56.292Z",
+          "hash": "edff040b6cb317fc",
+          "type": "other"
+        },
+        {
+          "title": "UPI Explained: How India’s Payment Revolution Works (2026) - Lapaas Voice",
+          "url": "https://voice.lapaas.com/what-is-upi-explained",
+          "content": "# UPI Lite, Credit on UPI, 123Pay and Other Innovations\n## UPI Lite and UPI Lite X\nUPI Lite is an “on-device wallet” for small payments. You load a small balance into it from your bank account, and then small payments (single payments up to ₹1,000) go through instantly without entering a UPI PIN and without hitting your main bank statement for every tiny transaction. This makes paying for tea, auto rides and groceries faster and reduces clutter.",
+          "score": 0.80746067,
+          "retrievedAt": "2026-12-19T05:21:58.035Z",
+          "hash": "402f5c8ed18e1c9c",
+          "type": "other"
+        },
+        {
+          "title": "How to make payments using UPI Lite",
+          "url": "https://indianexpress.com/article/technology/techook/how-to-use-upi-lite-to-make-payments-9214082",
+          "content": "# How to use UPI Lite: Small digital payments made easy\n## UPI Lite simplifies digital payments in India further by offering a PIN-less payment option for small transactions.\nUPI Lite is an on-device wallet from the National Payments Corporation of India (NPCI), and it is much simpler to use. It lets users make quick payments of up to Rs 500 at a time, with the wallet capable of holding a maximum balance of Rs 2,000. Unlike regular UPI payments, UPI Lite transactions don’t require a PIN for authentication, thereby reducing the payment failure rate – something that’s been an issue with UPI. [...] UPI Lite uses an on-device wallet approach, meaning the balance is tied to the smartphone and cannot be transferred to another device. When upgrading to a new phone, users must empty their UPI Lite wallet to avoid losing their money. The funds loaded into the UPI Lite wallet remain in the common library of the wallet app.\n\nAlso read | Google Pay launches UPI Lite to boost small value transactions",
+          "score": 0.8056322,
+          "retrievedAt": "2026-12-19T05:21:58.035Z",
+          "hash": "99a9913c676bb81e",
+          "type": "news"
+        },
+        {
+          "title": "NPCI designed \"UPI Lite – On-Device wallet\" functionality for UPI user",
+          "url": "https://currentaffairs.adda247.com/npci-designed-upi-lite",
+          "content": "National Payments Corporation of India (NPCI) designed the “UPI Lite – On-Device wallet” (“UPI Lite”) functionality for UPI users for small value transactions. About 75% of the total volume of retail transactions (including cash) in India are below Rs 100 transaction value. Further, 50% of the total UPI transactions are having a transaction value of up to Rs 200/-. To easily process such small value transactions, NPCI has launched this facility of “UPI Lite”.",
+          "score": 0.7988153,
+          "retrievedAt": "2026-12-19T05:21:58.035Z",
+          "hash": "7751c26501367ee9",
+          "type": "other"
+        },
+        {
+          "title": "UPI needed a 6-digit-PIN, then a fingerprint tap; now, at ₹29-lakh-crores/month, NPCI is building for the next stage. National Payments Corporation Of India (NPCI) is building the Unified Agent… | Sushant Shekhar",
+          "url": "https://www.linkedin.com/posts/sushant-futureblink_upi-needed-a-6-digit-pin-then-a-fingerprint-activity-7498703445516783616-4u5A",
+          "content": "# Sushant Shekhar’s Post\n## More Relevant Posts\nHow it works: → Users preload money into a UPI Lite wallet while online → Once loaded, payments can be made by tapping the phone near a certified PoS terminal → No internet needed on either the phone or the merchant device → No UPI PIN required for each transaction → Transaction value capped at Rs 2,000 → Details sync automatically once connectivity returns Why this matters. UPI already processes over 22 billion transactions a month. But it still fails the moment signal drops.",
+          "score": 0.77167153,
+          "retrievedAt": "2026-12-19T05:21:59.556Z",
+          "hash": "73b3f952609c2b82",
+          "type": "forum"
+        },
+        {
+          "title": "UPI Payment Setup Guide — How to Set Up & Use UPI in India — CitizenNest",
+          "url": "https://www.citizennest.com/guide/upi-payment-setup-guide",
+          "content": "# UPI Payment Setup Guide — How to Set Up & Use UPI in India\n## UPI Transaction Limits (2025)\n> Note: Some banks may set lower limits. Check with your bank for exact per-day/per-transaction caps.\n\n## What Is UPI Lite?\n\nUPI Lite is a feature launched by NPCI that allows small-value transactions without entering your UPI PIN. Think of it as a small digital wallet loaded from your bank account. [...] \n\n### How UPI Lite Works:\n1. Enable UPI Lite from your UPI app's settings\n2. Load money into UPI Lite wallet (max ₹2,000 balance)\n3. Make payments up to ₹500 per transaction — no PIN needed\n4. Works even with limited or no internet (UPI Lite X)\n5. Transactions are faster since they skip bank server processing\nBest for: Quick chai, auto-rickshaw, small shop payments.\n\n## UPI Transaction Failed? How to Fix\n\nUPI payments can fail for several reasons. Here are common issues and fixes:",
+          "score": 0.7444706,
+          "retrievedAt": "2026-12-19T05:21:59.556Z",
+          "hash": "6d10b252ccb8e4ee",
+          "type": "other"
+        },
+        {
+          "title": "Paytm now as Indian as Tata with zero Chinese ownership, 100% Made in India | Brands Awareness",
+          "url": "https://www.brandsawareness.com/finance/paytm-now-as-indian-as-tata-with-zero-chinese-ownership-100-made-in-india",
+          "content": "# Paytm in April 2026 — 100% Indian, Three Quarters Profitable & Going Global\n## Biggest Product Update of 2026: Biometric UPI Goes Live\nAuthenticate UPI payments up to ₹5,000 using your device’s fingerprint sensor — no PIN entry required. Faster for small daily transactions like chai, auto fare, grocery.\n\n👁️ Face ID UPI Payments\n\nUse Face ID (facial recognition) on supported devices to verify UPI payments instantly. Biometric check happens on-device — Paytm and banks do not store or access your biometric data.\n\n🏧 Cardless ATM Withdrawals\n\nScan a QR code at supported ATMs and authenticate with biometrics or UPI",
+          "score": 0.7394224,
+          "retrievedAt": "2026-12-19T05:21:59.556Z",
+          "hash": "53dfda141d8218c4",
+          "type": "other"
+        }
+      ],
+      "landscape": {
+        "feature": "UPI lite automatic pinless payments",
+        "checked": [
+          "Google Pay",
+          "PhonePe",
+          "Paytm",
+          "BHIM",
+          "Zepto",
+          "Blinkit",
+          "Amazon Pay",
+          "Cred"
+        ]
+      }
+    }
+  },
+  "checks": {
+    "market|q1|RBI's enhanced UPI Lite framework supports up to ₹1,000 per transaction and a ₹5,000 total wallet limit at any point in time.": {
+      "numbers": {
+        "total": 2,
+        "found": 2
+      },
+      "sites": 4,
+      "independent": 4,
+      "stale": true,
+      "undated": false,
+      "scope": {
+        "group": "same",
+        "place": "same",
+        "stretched": false
+      },
+      "support": "supported",
+      "note": "",
+      "quote": "UPI Lite: ₹1,000 per transaction RBI's enhanced UPI Lite framework supports up to ₹1,000 per transaction and a ₹5,000 wallet limit.",
+      "quoteFound": true,
+      "relevant": true,
+      "checkedBy": "groq:openai/gpt-oss-120b",
+      "at": "2026-12-19T05:22:06.543Z"
+    },
+    "market|q1|Covered domestic digital payments follow a two-factor authentication framework, with at least one factor dynamically created or proven unless exempted, while UPI Lite transactions are offline to the extent that Additional Factor of Authentication (AFA) is not required.": {
+      "numbers": {
+        "total": 0,
+        "found": 0
+      },
+      "sites": 2,
+      "independent": 2,
+      "stale": true,
+      "undated": false,
+      "scope": {
+        "group": "same",
+        "place": "same",
+        "stretched": false
+      },
+      "support": "supported",
+      "note": "offline AFA exemption also stated in another source",
+      "quote": "Covered domestic digital payments follow a two-factor framework, with at least one factor dynamically created or proven unless exempted.",
+      "quoteFound": true,
+      "relevant": true,
+      "checkedBy": "groq:openai/gpt-oss-120b",
+      "at": "2026-12-19T05:22:06.543Z"
+    },
+    "market|q1|NPCI doubled the on-device biometric authentication ceiling from ₹5,000 to ₹10,000 for eligible UPI transactions.": {
+      "numbers": {
+        "total": 2,
+        "found": 2
+      },
+      "sites": 1,
+      "independent": 1,
+      "stale": false,
+      "undated": false,
+      "scope": {
+        "group": "same",
+        "place": "same",
+        "stretched": false
+      },
+      "support": "supported",
+      "note": "",
+      "quote": "₹10,000 biometric approval limit NPCI doubled the on-device biometric authentication ceiling from ₹5,000 to ₹10,000 for eligible UPI transactions.",
+      "quoteFound": true,
+      "relevant": true,
+      "checkedBy": "groq:openai/gpt-oss-120b",
+      "at": "2026-12-19T05:22:06.543Z"
+    },
+    "market|q1|NPCI announced an increase in the transaction limit of certain payments using UPI from ₹1 lakh to ₹5 lakh for categories including Educational Services, IPOs, Hospitals, Tax Payments, and Government Securities.": {
+      "numbers": {
+        "total": 0,
+        "found": 0
+      },
+      "sites": 1,
+      "independent": 1,
+      "stale": true,
+      "undated": false,
+      "scope": {
+        "group": "same",
+        "place": "same",
+        "stretched": false
+      },
+      "support": "partly",
+      "note": "(Downgraded: the checker's quote could not be found in the source text.)",
+      "quote": "NPCI ... announced an increase in the transaction limit of certain payments using UPI to Rs 5 lakh. ... The categories for which the limit has been increased include Educational Services, IPOs, Hospitals, Tax Payments, and Government Securities.",
+      "quoteFound": false,
+      "relevant": false,
+      "relevanceNote": "about higher‑value categories, not PIN‑less UPI Lite",
+      "checkedBy": "groq:openai/gpt-oss-120b",
+      "at": "2026-12-19T05:22:06.543Z"
+    },
+    "market|q1|Users had to enter a 4- or 6-digit PIN for every minor transaction, slowing the payment down at busy merchant counters, which PIN-less solutions like UPI Lite aim to solve.": {
+      "numbers": {
+        "total": 0,
+        "found": 0
+      },
+      "sites": 2,
+      "independent": 2,
+      "stale": true,
+      "undated": false,
+      "scope": {
+        "group": "same",
+        "place": "same",
+        "stretched": false
+      },
+      "support": "supported",
+      "note": "",
+      "quote": "* User friction: users had to enter a 4- or 6-digit PIN for every minor transaction, slowing the payment down at busy merchant counters.",
+      "quoteFound": true,
+      "relevant": true,
+      "checkedBy": "groq:openai/gpt-oss-120b",
+      "at": "2026-12-19T05:22:06.543Z"
+    },
+    "market|q2|UPI Lite recorded 2.04 million transactions daily, valued at ₹20.02 crore in December 2024.": {
+      "numbers": {
+        "total": 3,
+        "found": 3
+      },
+      "sites": 2,
+      "independent": 1,
+      "stale": true,
+      "undated": false,
+      "scope": {
+        "group": "same",
+        "place": "same",
+        "stretched": false
+      },
+      "support": "supported",
+      "note": "",
+      "quote": "the National Payments Corporation of India’s (NPCI) low-value transaction payment method, UPI Lite, recorded 2.04 million transactions daily, valued at Rs 20.02 crore in December 2024.",
+      "quoteFound": true,
+      "relevant": true,
+      "checkedBy": "groq:openai/gpt-oss-120b",
+      "at": "2026-12-19T05:22:06.543Z"
+    },
+    "market|q2|More than 50 million users have adopted UPI Lite as of 2024.": {
+      "numbers": {
+        "total": 2,
+        "found": 2
+      },
+      "sites": 1,
+      "independent": 1,
+      "stale": true,
+      "undated": false,
+      "scope": {
+        "group": "same",
+        "place": "same",
+        "stretched": false
+      },
+      "support": "supported",
+      "note": "",
+      "quote": "As of 2024, more than 50 million users have adopted UPI Lite, signaling its growing importance in India's cashless economy.",
+      "quoteFound": true,
+      "relevant": true,
+      "checkedBy": "gemini-3.5-flash-lite",
+      "at": "2026-12-19T05:22:06.543Z"
+    },
+    "market|q2|UPI Lite boasts an impressive 99.9% success rate, even during peak transaction hours.": {
+      "numbers": {
+        "total": 1,
+        "found": 1
+      },
+      "sites": 2,
+      "independent": 2,
+      "stale": false,
+      "undated": false,
+      "scope": {
+        "group": "same",
+        "place": "same",
+        "stretched": false
+      },
+      "support": "supported",
+      "note": "",
+      "quote": "UPI Lite boasts an impressive 99.9% success rate, even during peak transaction hours.",
+      "quoteFound": true,
+      "relevant": true,
+      "checkedBy": "gemini-3.5-flash-lite",
+      "at": "2026-12-19T05:22:06.543Z"
+    },
+    "market|q2|UPI Lite adoption has remained low or experienced slower initial traction due to limits and challenges, with some reports noting it has not gained significant traction or flopped initially.": {
+      "numbers": {
+        "total": 0,
+        "found": 0
+      },
+      "sites": 3,
+      "independent": 3,
+      "stale": true,
+      "undated": false,
+      "scope": {
+        "group": "same",
+        "place": "same",
+        "stretched": false
+      },
+      "support": "supported",
+      "note": "",
+      "quote": "UPI Lite adoption remains low despite advantages, potential",
+      "quoteFound": true,
+      "relevant": true,
+      "checkedBy": "gemini-3.5-flash-lite",
+      "at": "2026-12-19T05:22:06.543Z"
+    },
+    "market|q2|There was a 13 per cent year-on-year increase in the average ticket size of a UPI Lite transaction, rising from ₹87 in December 2023 to ₹98 in December 2024.": {
+      "numbers": {
+        "total": 5,
+        "found": 5
+      },
+      "sites": 1,
+      "independent": 1,
+      "stale": true,
+      "undated": false,
+      "scope": {
+        "group": "same",
+        "place": "same",
+        "stretched": false
+      },
+      "support": "supported",
+      "note": "",
+      "quote": "There was a 13 per cent year-on-year increase in the average ticket size of a UPI Lite transaction, rising from Rs 87 in December 2023 to Rs 98 in December 2024.",
+      "quoteFound": true,
+      "relevant": true,
+      "checkedBy": "gemini-3.5-flash-lite",
+      "at": "2026-12-19T05:22:06.543Z"
+    },
+    "competitors|c0|PhonePe offers UPI Lite, allowing PIN-less transactions for low-value amounts.": {
+      "numbers": {
+        "total": 0,
+        "found": 0
+      },
+      "sites": 2,
+      "independent": 2,
+      "stale": true,
+      "undated": false,
+      "scope": {
+        "group": "same",
+        "place": "same",
+        "stretched": false
+      },
+      "support": "supported",
+      "note": "",
+      "quote": "The feature allows users to initiate low-value payments under Rs. 200, with a single tap from their UPI LITE account without entering a PIN.",
+      "quoteFound": true,
+      "relevant": true,
+      "checkedBy": "gemini-3.5-flash-lite",
+      "at": "2026-12-19T05:22:06.543Z"
+    },
+    "competitors|c0|Google Pay offers UPI Lite for PIN-less small-value payments.": {
+      "numbers": {
+        "total": 0,
+        "found": 0
+      },
+      "sites": 3,
+      "independent": 3,
+      "stale": true,
+      "undated": false,
+      "scope": {
+        "group": "same",
+        "place": "same",
+        "stretched": false
+      },
+      "support": "supported",
+      "note": "",
+      "quote": "The new feature allows small transactions without the need for entering UPI PIN.",
+      "quoteFound": true,
+      "relevant": true,
+      "checkedBy": "gemini-3.5-flash-lite",
+      "at": "2026-12-19T05:22:06.543Z"
+    },
+    "competitors|c0|Paytm offers UPI Lite with auto top-up for PIN-less small payments.": {
+      "numbers": {
+        "total": 0,
+        "found": 0
+      },
+      "sites": 2,
+      "independent": 2,
+      "stale": true,
+      "undated": false,
+      "scope": {
+        "group": "same",
+        "place": "same",
+        "stretched": false
+      },
+      "support": "supported",
+      "note": "",
+      "quote": "UPI Lite lets users keep a maximum balance of ₹2,000 for small, PIN-less transactions.",
+      "quoteFound": true,
+      "relevant": true,
+      "checkedBy": "gemini-3.5-flash-lite",
+      "at": "2026-12-19T05:22:06.543Z"
+    },
+    "competitors|c0|BHIM app offers UPI Lite for small-value transactions without a UPI PIN.": {
+      "numbers": {
+        "total": 0,
+        "found": 0
+      },
+      "sites": 3,
+      "independent": 3,
+      "stale": true,
+      "undated": false,
+      "scope": {
+        "group": "same",
+        "place": "same",
+        "stretched": false
+      },
+      "support": "supported",
+      "note": "",
+      "quote": "UPI Lite Feature: Here's Step-by-Step guide to enable the service on your BHIM app UPI Lite Feature: Here's Step-by-Step guide to enable the service on your BHIM app Join UPI Lite service is an on-device wallet that allows users to do payments of small monetary value without UPI Pin.",
+      "quoteFound": true,
+      "relevant": true,
+      "checkedBy": "gemini-3.5-flash-lite",
+      "at": "2026-12-19T05:22:06.543Z"
+    },
+    "competitors|c0|Amazon Pay offers biometric authentication using fingerprint or facial recognition for UPI payments without entering a PIN.": {
+      "numbers": {
+        "total": 0,
+        "found": 0
+      },
+      "sites": 1,
+      "independent": 1,
+      "stale": false,
+      "undated": false,
+      "scope": {
+        "group": "same",
+        "place": "same",
+        "stretched": false
+      },
+      "support": "supported",
+      "note": "",
+      "quote": "You can now make UPI payments with fingerprint or facial recognition on Amazon Pay Amazon has now made it easier to make UPI payments by enabling biometric authentication.",
+      "quoteFound": true,
+      "relevant": true,
+      "checkedBy": "gemini-3.5-flash-lite",
+      "at": "2026-12-19T05:22:06.543Z"
+    },
+    "competitors|q3|PhonePe, Google Pay, Paytm, and BHIM offer UPI Lite for PIN-less or one-click payment features.": {
+      "numbers": {
+        "total": 0,
+        "found": 0
+      },
+      "sites": 4,
+      "independent": 4,
+      "stale": true,
+      "undated": false,
+      "scope": {
+        "group": "same",
+        "place": "same",
+        "stretched": false
+      },
+      "support": "supported",
+      "note": "",
+      "quote": "PhonePe goes live with UPI LITE to enable low-value transactions",
+      "quoteFound": true,
+      "relevant": true,
+      "checkedBy": "gemini-3.5-flash-lite",
+      "at": "2026-12-19T05:22:06.543Z"
+    },
+    "competitors|q3|UPI Lite allows single transactions up to ₹1,000 without entering a PIN, with a maximum wallet balance limit of ₹5,000 and a daily spending limit of ₹4,000.": {
+      "numbers": {
+        "total": 3,
+        "found": 3
+      },
+      "sites": 3,
+      "independent": 3,
+      "stale": true,
+      "undated": false,
+      "scope": {
+        "group": "same",
+        "place": "same",
+        "stretched": false
+      },
+      "support": "supported",
+      "note": "",
+      "quote": "The upper limit for UPI lite transactions has increased from Rs. 500 to Rs. 1000 which can be done without entering a PIN. The maximum limit of wallet balance has also increased to Rs, 5,000 from Rs. 2,000. What doesn’t change is the daily transaction limit which still stands at Rs. 4,000.",
+      "quoteFound": true,
+      "relevant": true,
+      "checkedBy": "gemini-3.5-flash-lite",
+      "at": "2026-12-19T05:22:06.543Z"
+    },
+    "competitors|q3|Biometric UPI authentication allows PIN-less payments up to ₹5,000 using fingerprint scans or facial recognition.": {
+      "numbers": {
+        "total": 1,
+        "found": 1
+      },
+      "sites": 2,
+      "independent": 2,
+      "stale": false,
+      "undated": false,
+      "scope": {
+        "group": "same",
+        "place": "same",
+        "stretched": false
+      },
+      "support": "supported",
+      "note": "",
+      "quote": "Biometric UPI authentication replaces the need to enter a UPI PIN for small-value transactions. Instead, users can authorise payments using device-level verification such as fingerprint scans or facial recognition. However, in line with regulatory norms, this facility is limited to transactions up to ₹5,000.",
+      "quoteFound": true,
+      "relevant": true,
+      "checkedBy": "gemini-3.5-flash-lite",
+      "at": "2026-12-19T05:22:06.543Z"
+    },
+    "competitors|q4|Payment gateways and platforms manage checkouts by enforcing NPCI guidelines that push toward UPI Intent and QR flows while restricting manual VPA entry on mobile devices.": {
+      "numbers": {
+        "total": 0,
+        "found": 0
+      },
+      "sites": 2,
+      "independent": 2,
+      "stale": false,
+      "undated": false,
+      "scope": {
+        "group": "same",
+        "place": "same",
+        "stretched": false
+      },
+      "support": "supported",
+      "note": "",
+      "quote": "Effective February 2026, NPCI guidelines restrict manual VPA entry for mobile transactions, making Intent compliance mandatory for mobile apps.",
+      "quoteFound": true,
+      "relevant": true,
+      "checkedBy": "groq:openai/gpt-oss-120b",
+      "at": "2026-12-19T05:22:06.543Z"
+    },
+    "competitors|q4|Signed Intent helps prevent deep-link tampering in the UPI Intent flow.": {
+      "numbers": {
+        "total": 0,
+        "found": 0
+      },
+      "sites": 1,
+      "independent": 1,
+      "stale": false,
+      "undated": false,
+      "scope": {
+        "group": "same",
+        "place": "same",
+        "stretched": false
+      },
+      "support": "supported",
+      "note": "",
+      "quote": "Security features like Signed Intent prevent deep-link tampering, an advanced advantage unique to the Intent flow.",
+      "quoteFound": true,
+      "relevant": true,
+      "checkedBy": "groq:openai/gpt-oss-120b",
+      "at": "2026-12-19T05:22:06.543Z"
+    }
+  },
+  "synthesis": {
+    "round": 1,
+    "verdict": "weak",
+    "verdictWhy": "RBI regulations mandate two-factor authentication for digital payments, restricting PIN-less transactions to a dated cap of ₹1,000 (or ₹10,000 for biometric flows). Uncapped PIN-less UPI is non-compliant and carries unviable fraud liability risks.",
+    "problem": "Entering a UPI PIN for every transaction creates friction and checkout delays. While PIN-less solutions like UPI Lite solve this for small amounts, high-value checkouts still require multi-factor authentication under regulatory rules.",
+    "problemFindingIds": [
+      "M1",
+      "M2",
+      "M5",
+      "C7"
+    ],
+    "segments": [
+      {
+        "name": "UPI Lite users making small daily transactions",
+        "why": "Over 50 million users adopted UPI Lite to eliminate PIN friction at busy counters for small payments.",
+        "findingIds": [
+          "M5",
+          "M7"
+        ],
+        "rules": "allowed",
+        "rulesWhy": "RBI regulations permit PIN-less UPI Lite payments up to the dated transaction limit of ₹1,000.",
+        "evidence": "indirect"
+      }
+    ],
+    "keyFacts": [
+      {
+        "statement": "RBI rules mandate two-factor authentication for digital payments unless explicitly exempted.",
+        "findingIds": [
+          "M2"
+        ]
+      },
+      {
+        "statement": "UPI Lite permits PIN-less payments up to a dated limit of ₹1,000 with a ₹5,000 wallet limit.",
+        "findingIds": [
+          "M1",
+          "C7"
+        ]
+      },
+      {
+        "statement": "NPCI set the on-device biometric authentication ceiling for eligible UPI transactions at ₹10,000 in 2026.",
+        "findingIds": [
+          "M3",
+          "C8"
+        ]
+      }
+    ],
+    "conflicts": [
+      {
+        "topic": "UPI Lite adoption levels",
+        "note": "Some reports indicate UPI Lite adoption flopped or gained slow initial traction, whereas other reports cite over 50 million users and over 2 million daily transactions in dated 2024 metrics.",
+        "findingIds": [
+          "M6",
+          "M7",
+          "M9"
+        ]
+      }
+    ],
+    "gaps": [
+      "Proprietary liability management protocols used by payment gateways during high-value checkouts are not detailed.",
+      "Isolated transaction failure rate comparisons between UPI Lite and standard UPI flows are missing beyond general high success rates."
+    ],
+    "followUps": [],
+    "dropped": 1,
+    "recommendation": "drop",
+    "headline": "Drop the idea: RBI rules forbid uncapped PIN-less UPI payments.",
+    "bottomLine": "Do not build uncapped PIN-less UPI. RBI mandates two-factor authentication for digital payments, capping PIN-less limits at ₹1,000. Re-evaluate only if RBI lifts 2FA restrictions for high-value payments.",
+    "reasons": [
+      {
+        "text": "RBI mandates two-factor authentication, capping PIN-less UPI transactions at a dated limit of ₹1,000.",
+        "direction": "against",
+        "findingIds": [
+          "M1",
+          "M2",
+          "C7"
+        ]
+      },
+      {
+        "text": "Biometric UPI authentication allows PIN-less payments up to ₹10,000, but does not allow uncapped amounts.",
+        "direction": "against",
+        "findingIds": [
+          "M3",
+          "C5",
+          "C8"
+        ]
+      },
+      {
+        "text": "UPI Lite processed 2.04 million daily transactions in dated 2024 data, proving demand for low-ticket PIN-less payments.",
+        "direction": "for",
+        "findingIds": [
+          "M6"
+        ]
+      }
+    ],
+    "demand": {
+      "answer": "unproven",
+      "summary": "Demand exists for small-ticket PIN-less payments via UPI Lite, but zero evidence shows consumer demand for high-value PIN-less payments.",
+      "metrics": [
+        {
+          "value": "2.04 million",
+          "label": "daily UPI Lite transactions in December 2024",
+          "findingIds": [
+            "M6"
+          ]
+        },
+        {
+          "value": "₹20.02 crore",
+          "label": "daily UPI Lite transaction value in December 2024",
+          "findingIds": [
+            "M6"
+          ]
+        },
+        {
+          "value": "50 million",
+          "label": "users adopted UPI Lite as of 2024",
+          "findingIds": [
+            "M7"
+          ]
+        }
+      ],
+      "findingIds": [
+        "M5",
+        "M6",
+        "M7"
+      ]
+    },
+    "competition": {
+      "answer": "open",
+      "summary": "No competitors offer uncapped high-value PIN-less UPI due to RBI rules, though PhonePe, Google Pay, Paytm, and BHIM offer UPI Lite.",
+      "players": [
+        {
+          "name": "PhonePe",
+          "kind": "similar",
+          "offers": "UPI Lite for PIN-less low-value transactions up to ₹1,000.",
+          "since": "",
+          "gap": "Does not support PIN-less transactions above ₹1,000 or uncapped amounts.",
+          "findingIds": [
+            "C1",
+            "C6",
+            "C7"
+          ]
+        },
+        {
+          "name": "Google Pay",
+          "kind": "similar",
+          "offers": "UPI Lite for PIN-less small-value payments.",
+          "since": "",
+          "gap": "Does not support high-value PIN-less payments.",
+          "findingIds": [
+            "C2",
+            "C6",
+            "C7"
+          ]
+        },
+        {
+          "name": "Paytm",
+          "kind": "similar",
+          "offers": "UPI Lite with auto top-up for PIN-less small payments.",
+          "since": "",
+          "gap": "Does not offer uncapped PIN-less payments.",
+          "findingIds": [
+            "C3",
+            "C6",
+            "C7"
+          ]
+        },
+        {
+          "name": "BHIM",
+          "kind": "similar",
+          "offers": "UPI Lite for small-value transactions without a PIN.",
+          "since": "",
+          "gap": "Does not support uncapped high-value transactions without a PIN.",
+          "findingIds": [
+            "C4",
+            "C6",
+            "C7"
+          ]
+        },
+        {
+          "name": "Amazon Pay",
+          "kind": "similar",
+          "offers": "Biometric authentication for UPI payments without entering a PIN up to ₹10,000.",
+          "since": "",
+          "gap": "Does not support uncapped PIN-less payments without biometric multi-factor authentication.",
+          "findingIds": [
+            "C5",
+            "C8"
+          ]
+        }
+      ],
+      "checked": [
+        "Google Pay",
+        "PhonePe",
+        "Paytm",
+        "BHIM",
+        "Zepto",
+        "Blinkit",
+        "Amazon Pay",
+        "Cred"
+      ]
+    },
+    "users": {
+      "answer": "UPI users making daily payments",
+      "summary": "Users adopted UPI Lite to avoid entering PINs for minor counter transactions, but no research shows users want zero PIN security for high-value payments.",
+      "findingIds": [
+        "M5",
+        "M7"
+      ]
+    },
+    "risks": [
+      {
+        "risk": "RBI two-factor authentication mandate strictly forbids uncapped PIN-less payments",
+        "severity": "blocker",
+        "why": "RBI requires multi-factor authentication for digital payments, restricting PIN-less exemptions to capped amounts like UPI Lite.",
+        "findingIds": [
+          "M1",
+          "M2",
+          "C7"
+        ]
+      }
+    ],
+    "nextSteps": [
+      {
+        "action": "Consult RBI and NPCI regulatory guidelines regarding 2FA exemption limits.",
+        "owner": "Compliance",
+        "why": "Confirm regulatory blockers preventing uncapped PIN-less UPI transactions."
+      },
+      {
+        "action": "Evaluate NPCI biometric authentication framework up to ₹10,000 ceiling.",
+        "owner": "Engineering",
+        "why": "Assess compliant biometric alternative to traditional PIN entry."
+      }
+    ],
+    "bets": {
+      "value": {
+        "risk": "high",
+        "why": "No findings indicate users are willing to trade payment security for speed on high-value purchases.",
+        "findingIds": []
+      },
+      "usability": {
+        "risk": "low",
+        "why": "Removing PIN entry reduces friction and speeds up checkout.",
+        "findingIds": [
+          "M5"
+        ]
+      },
+      "feasibility": {
+        "risk": "high",
+        "why": "NPCI and bank systems enforce strict transaction limits of ₹1,000 for UPI Lite and ₹10,000 for biometrics.",
+        "findingIds": [
+          "M1",
+          "M3",
+          "C7",
+          "C8"
+        ]
+      },
+      "viability": {
+        "risk": "high",
+        "why": "Uncapped PIN-less transactions violate RBI 2FA rules and introduce severe fraud liability risks.",
+        "findingIds": [
+          "M1",
+          "M2"
+        ]
+      }
+    },
+    "whyNow": {
+      "text": "NPCI expanded the biometric UPI ceiling to ₹10,000 in 2026, offering a compliant path for PIN-less checkout.",
+      "findingIds": [
+        "M3",
+        "C8"
+      ]
+    },
+    "successMetric": {
+      "metric": "Share of eligible low-value transactions completed without PIN entry",
+      "why": "Tracks user adoption of compliant, friction-free payment mechanisms within regulatory caps."
+    },
+    "decisionPaths": [
+      {
+        "if": "RBI removes 2FA requirements for high-value UPI transactions",
+        "then": "investigate",
+        "action": "Assess sponsor bank fraud models and liability frameworks."
+      },
+      {
+        "if": "NPCI increases biometric UPI limits above ₹10,000",
+        "then": "investigate",
+        "action": "Explore integrating biometric PIN-less checkout for higher ticket sizes."
+      }
+    ],
+    "assumptions": [
+      {
+        "id": "A1",
+        "text": "RBI and NPCI regulations permit PIN-less UPI transactions for high and uncapped transaction amounts without multi-factor authentication.",
+        "kind": "rules",
+        "status": "contradicted",
+        "why": "RBI mandates 2FA; PIN-less payments are capped at a dated limit of ₹1,000.",
+        "findingIds": [
+          "M1",
+          "M2",
+          "C7"
+        ]
+      },
+      {
+        "id": "A2",
+        "text": "Indian consumers prefer removing PIN entry friction over the potential security risks for high-value payments.",
+        "kind": "value",
+        "status": "unproven",
+        "why": "No evidence shows consumers prefer removing PIN protection for high-value payments.",
+        "findingIds": [
+          "M5"
+        ]
+      },
+      {
+        "id": "A3",
+        "text": "NPCI infrastructure and sponsor banks technically support processing zero-PIN UPI transactions above existing UPI Lite limits.",
+        "kind": "feasibility",
+        "status": "contradicted",
+        "why": "NPCI caps PIN-less UPI Lite at ₹1,000 and biometric UPI at ₹10,000.",
+        "findingIds": [
+          "M1",
+          "M3",
+          "C7",
+          "C8"
+        ]
+      },
+      {
+        "id": "A4",
+        "text": "The financial fraud liability and chargeback costs associated with PIN-less high-value UPI transactions are sustainable for the business.",
+        "kind": "viability",
+        "status": "unproven",
+        "why": "No research shows financial fraud liability for high-value PIN-less payments is sustainable.",
+        "findingIds": []
+      }
+    ],
+    "modelRecommendation": "drop",
+    "excludedIds": [
+      "M4"
+    ]
+  },
+  "followUpsDone": true
+}
