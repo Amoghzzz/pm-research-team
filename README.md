@@ -86,6 +86,14 @@ Gemini's free tier allows few Flash calls a day, so researchers use Flash-Lite a
 
 `src/limits.ts` remembers, for the whole server and across restarts (`runs/_limits.json`), which model is used up for the day (Gemini resets at midnight US Pacific time) and whether Tavily's monthly searches are gone. Calls skip used-up models instead of retrying them. If every model or the searches are used up, no new run starts and the home page and form say until when; a run that hits a limit halfway is **paused**, not failed, and Resume carries on after the reset without repeating finished work. For a public site, `DAILY_RUNS` and `RUNS_PER_VISITOR` in `.env.local` cap new runs a day (unset = no cap), and `MONTHLY_SEARCHES` / `RUN_SEARCH_RESERVE` track Tavily's allowance. `GET /api/limits` reports the state.
 
+## Deploying (Render, free)
+
+1. On render.com, sign in with GitHub and create a **Web Service** from this repository, instance type **Free**.
+2. Build command `npm install`, start command `npm start`.
+3. Environment variables: `GEMINI_API_KEY`, `TAVILY_API_KEY`, `GROQ_API_KEY` (optional), `PUBLIC=1`, `ADMIN_TOKEN` (a long random secret), `DAILY_RUNS=5`, `RUNS_PER_VISITOR=1`, `MAX_PARALLEL=2`, `CALL_GAP_MS=1500`.
+
+Render's free services sleep after 15 minutes without visitors (about a minute to wake) and keep no files across restarts: the examples come back from git, but visitors' own runs and the day's run count start fresh. The app tells visitors to download what they want to keep.
+
 ## Private runs on a public site
 
 On your laptop every run is visible to you, as before. On a host, set `PUBLIC=1`: each visitor (a browser cookie) sees, downloads and acts on only the runs they started; runs are tagged with a one-way fingerprint of that cookie, not the cookie itself. Anyone else's run answers "No such run". To feature finished runs, copy their folders from `runs/` into `examples/` (committed to git): they are copied into `runs/` when the server starts, shown to every visitor as "Example", and read-only (the replay works; approving, resuming and spot-checks don't). Set `ADMIN_TOKEN` and open `/?admin=<token>` once to see every run yourself. Code: `src/access.ts`.

@@ -11,15 +11,19 @@
     "approve": "tsx src/approve.ts",
     "spec": "tsx src/spec.ts",
     "ui": "tsx src/server.ts",
-    "bench": "tsx src/bench.ts"
+    "bench": "tsx src/bench.ts",
+    "start": "tsx src/server.ts"
   },
   "dependencies": {
     "@google/genai": "^3.6.1",
-    "dotenv": "^18.0.10"
+    "dotenv": "^18.0.10",
+    "tsx": "^4.23.15"
   },
   "devDependencies": {
     "@types/node": "^22.0.0",
-    "tsx": "^4.23.15",
     "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": ">=22"
   }
 }
